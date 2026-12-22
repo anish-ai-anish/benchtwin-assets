@@ -1,0 +1,32 @@
+{
+  "id": "led_red",
+  "board": "5mm Red LED",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "led_red.glb",
+  "pins": [
+    {
+      "name": "A",
+      "role": "anode_positive_longer_lead",
+      "x": -1.27,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "name": "K",
+      "role": "cathode_negative_flat_side",
+      "x": 1.27,
+      "y": 0.0,
+      "z": 0.0
+    }
+  ],
+  "notes": "A = (-1.27, 0, 0) longer lead; K = (1.27, 0, 0) flat side on flange. Always use a series resistor.",
+  "forward_voltage_v": 2.0,
+  "forward_current_ma": 20
+}

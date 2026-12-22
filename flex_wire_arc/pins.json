@@ -1,0 +1,33 @@
+{
+  "id": "flex_wire_arc",
+  "board": "Flexible Jumper Wire Arc (dynamic)",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "flex_wire_arc.glb",
+  "pins": [
+    {
+      "name": "start",
+      "role": "arc_endpoint_start",
+      "x": -25.0,
+      "y": 14.0,
+      "z": -8.0
+    },
+    {
+      "name": "end",
+      "role": "arc_endpoint_end",
+      "x": 25.0,
+      "y": 14.0,
+      "z": 8.0
+    }
+  ],
+  "notes": "Dynamic part: endpoints snap to any 2.54 mm grid pin. Rebuild tube from spline_arc.json; dispose old GPU buffers before allocating new ones to avoid GC churn on Mali-G52.",
+  "dynamic": true,
+  "spline_arc": "spline_arc.json",
+  "sag_mm": 6.0
+}

@@ -1,0 +1,46 @@
+{
+  "id": "dht22",
+  "board": "AM2302/DHT22 Temperature-Humidity",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "dht22.glb",
+  "pins": [
+    {
+      "name": "VDD",
+      "role": "supply_3v3_5v",
+      "x": -3.81,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "name": "DATA",
+      "role": "single_wire_data_pullup_4k7",
+      "x": -1.27,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "name": "NC",
+      "role": "not_connected",
+      "x": 1.27,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "name": "GND",
+      "role": "ground",
+      "x": 3.81,
+      "y": 0.0,
+      "z": 0.0
+    }
+  ],
+  "notes": "DATA needs 4.7k pull-up to VDD. Max 1 Hz sampling. NC = do not connect.",
+  "supply_voltage_v": 5.0,
+  "sampling_hz_max": 1
+}

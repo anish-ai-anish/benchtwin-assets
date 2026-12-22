@@ -1,0 +1,45 @@
+{
+  "id": "hc_sr04",
+  "board": "HC-SR04 Ultrasonic Rangefinder",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "hc_sr04.glb",
+  "pins": [
+    {
+      "name": "VCC",
+      "role": "supply_5v",
+      "x": -3.81,
+      "y": 10.4,
+      "z": 8.89
+    },
+    {
+      "name": "TRIG",
+      "role": "trigger_input",
+      "x": -1.27,
+      "y": 10.4,
+      "z": 8.89
+    },
+    {
+      "name": "ECHO",
+      "role": "echo_output_5v",
+      "x": 1.27,
+      "y": 10.4,
+      "z": 8.89
+    },
+    {
+      "name": "GND",
+      "role": "ground",
+      "x": 3.81,
+      "y": 10.4,
+      "z": 8.89
+    }
+  ],
+  "notes": "Header along front edge z=+8.89. ECHO outputs 5V - use divider for 3.3V boards. Range 2-400 cm.",
+  "supply_voltage_v": 5.0
+}

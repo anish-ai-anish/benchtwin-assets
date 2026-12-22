@@ -1,0 +1,80 @@
+{
+  "id": "attiny85",
+  "board": "ATtiny85 (DIP-8)",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "attiny85.glb",
+  "pins": [
+    {
+      "name": "RST",
+      "role": "reset / PB5 / ADC5",
+      "x": -3.81,
+      "y": 0.0,
+      "z": 4.2,
+      "dip_pin": 1
+    },
+    {
+      "name": "PB3",
+      "role": "GPIO / PWM / ADC3 / USB D-",
+      "x": -1.27,
+      "y": 0.0,
+      "z": 4.2,
+      "dip_pin": 2
+    },
+    {
+      "name": "PB4",
+      "role": "GPIO / PWM / ADC4 / USB D+",
+      "x": 1.27,
+      "y": 0.0,
+      "z": 4.2,
+      "dip_pin": 3
+    },
+    {
+      "name": "GND",
+      "role": "ground",
+      "x": 3.81,
+      "y": 0.0,
+      "z": 4.2,
+      "dip_pin": 4
+    },
+    {
+      "name": "PB0",
+      "role": "GPIO / PWM / MOSI / AIN0",
+      "x": 3.81,
+      "y": 0.0,
+      "z": -4.2,
+      "dip_pin": 5
+    },
+    {
+      "name": "PB1",
+      "role": "GPIO / PWM / MISO / AIN1",
+      "x": 1.27,
+      "y": 0.0,
+      "z": -4.2,
+      "dip_pin": 6
+    },
+    {
+      "name": "PB2",
+      "role": "GPIO / ADC1 / SCK / OC1B",
+      "x": -1.27,
+      "y": 0.0,
+      "z": -4.2,
+      "dip_pin": 7
+    },
+    {
+      "name": "VCC",
+      "role": "2.7-5.5V supply",
+      "x": -3.81,
+      "y": 0.0,
+      "z": -4.2,
+      "dip_pin": 8
+    }
+  ],
+  "notes": "DIP-8, 2.54 mm pitch; notch at -X end, pin 1 at (-3.81, 0, +4.2). Needs an ISP programmer (USBasp) to flash."
+}

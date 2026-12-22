@@ -1,0 +1,31 @@
+{
+  "id": "jumper_dupont",
+  "board": "DuPont Male-Male Jumper Wire (150 mm)",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "jumper_dupont.glb",
+  "pins": [
+    {
+      "name": "end_a",
+      "role": "male_pin_a",
+      "x": -75.0,
+      "y": 2.0,
+      "z": 0
+    },
+    {
+      "name": "end_b",
+      "role": "male_pin_b",
+      "x": 75.0,
+      "y": 2.0,
+      "z": 0
+    }
+  ],
+  "notes": "Male 0.64 mm square pins; snap either end to a 2.54 mm header socket at plug_y_mm.",
+  "length_mm": 150.0
+}

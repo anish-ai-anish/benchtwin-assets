@@ -1,0 +1,38 @@
+{
+  "id": "bldc_1000kv",
+  "board": "2212 1000KV Brushless Outrunner",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "bldc_1000kv.glb",
+  "pins": [
+    {
+      "name": "A",
+      "role": "phase_a",
+      "x": -2.54,
+      "y": 0.0,
+      "z": 12.0
+    },
+    {
+      "name": "B",
+      "role": "phase_b",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 12.0
+    },
+    {
+      "name": "C",
+      "role": "phase_c",
+      "x": 2.54,
+      "y": 0.0,
+      "z": 12.0
+    }
+  ],
+  "notes": "3-phase motor - MUST use a 3-phase ESC. Never connect to DC supply or L298N. KV=1000 RPM/V.",
+  "kv": 1000
+}

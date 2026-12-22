@@ -1,0 +1,112 @@
+{
+  "id": "l298n",
+  "board": "L298N Dual H-Bridge Motor Driver",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "l298n.glb",
+  "pins": [
+    {
+      "name": "ENA",
+      "role": "pwm_enable_a",
+      "x": -6.35,
+      "y": 10.4,
+      "z": -18.0
+    },
+    {
+      "name": "IN1",
+      "role": "direction_a1",
+      "x": -3.81,
+      "y": 10.4,
+      "z": -18.0
+    },
+    {
+      "name": "IN2",
+      "role": "direction_a2",
+      "x": -1.27,
+      "y": 10.4,
+      "z": -18.0
+    },
+    {
+      "name": "IN3",
+      "role": "direction_b1",
+      "x": 1.27,
+      "y": 10.4,
+      "z": -18.0
+    },
+    {
+      "name": "IN4",
+      "role": "direction_b2",
+      "x": 3.81,
+      "y": 10.4,
+      "z": -18.0
+    },
+    {
+      "name": "ENB",
+      "role": "pwm_enable_b",
+      "x": 6.35,
+      "y": 10.4,
+      "z": -18.0
+    },
+    {
+      "name": "OUT1",
+      "role": "motor_a_terminal_1",
+      "x": -18.0,
+      "y": 9.75,
+      "z": -2.54
+    },
+    {
+      "name": "OUT2",
+      "role": "motor_a_terminal_2",
+      "x": -18.0,
+      "y": 9.75,
+      "z": 2.54
+    },
+    {
+      "name": "OUT3",
+      "role": "motor_b_terminal_1",
+      "x": 18.0,
+      "y": 9.75,
+      "z": -2.54
+    },
+    {
+      "name": "OUT4",
+      "role": "motor_b_terminal_2",
+      "x": 18.0,
+      "y": 9.75,
+      "z": 2.54
+    },
+    {
+      "name": "12V",
+      "role": "motor_supply_input",
+      "x": -5.08,
+      "y": 9.75,
+      "z": 18.0
+    },
+    {
+      "name": "GND",
+      "role": "ground_common",
+      "x": 0.0,
+      "y": 9.75,
+      "z": 18.0
+    },
+    {
+      "name": "5V",
+      "role": "regulated_5v_out_or_in",
+      "x": 5.08,
+      "y": 9.75,
+      "z": 18.0
+    }
+  ],
+  "notes": "Remove ENA/ENB jumpers for PWM speed control. 12V terminal accepts motor supply (up to 35V); 5V output active when jumper on. 2A per channel.",
+  "motor_supply_v": [
+    5,
+    35
+  ],
+  "max_current_a": 2
+}

@@ -1,0 +1,49 @@
+{
+  "id": "buck_lm2596",
+  "board": "LM2596 Adjustable Step-Down Module",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "buck_lm2596.glb",
+  "pins": [
+    {
+      "name": "IN+",
+      "role": "input_positive",
+      "x": -18.0,
+      "y": 9.75,
+      "z": -2.54
+    },
+    {
+      "name": "IN-",
+      "role": "input_negative",
+      "x": -18.0,
+      "y": 9.75,
+      "z": 2.54
+    },
+    {
+      "name": "OUT+",
+      "role": "output_positive",
+      "x": 18.0,
+      "y": 9.75,
+      "z": -2.54
+    },
+    {
+      "name": "OUT-",
+      "role": "output_negative",
+      "x": 18.0,
+      "y": 9.75,
+      "z": 2.54
+    }
+  ],
+  "notes": "Input 4.5-35V, output 1.25-30V, 3A max (heatsink above ~1.5A). Set output with multimeter under load before connecting circuit.",
+  "input_voltage_v": [
+    4.5,
+    35
+  ],
+  "max_current_a": 3
+}

@@ -21,7 +21,7 @@ def check(path, max_bytes=250 * 1024):
     bv = g["bufferViews"]
     count = acc[0]["count"]
     assert acc[1]["count"] == count and acc[2]["count"] == count
-    assert acc[3]["count"] == count % 3 * 0 + (count // 3) * 3  # triangles only
+    assert acc[3]["count"] % 3 == 0, "index count must be a multiple of 3"
 
     def blob(i):
         v = bv[i]

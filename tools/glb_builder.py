@@ -48,6 +48,13 @@ class MeshBuilder:
         self._tri(p0, p1, p2, n, c)
         self._tri(p0, p2, p3, n, c)
 
+    def add_plate(self, x, y, z, w, d, color, shades=False):
+        """Flat upward-facing quad (2 tris, 4 verts) for silkscreen, holes, LED segments."""
+        hx, hz = w / 2.0, d / 2.0
+        verts = [(x - hx, y, z - hz), (x - hx, y, z + hz),
+                 (x + hx, y, z + hz), (x + hx, y, z - hz)]
+        self._quad(verts[0], verts[1], verts[2], verts[3], (0, 1, 0), color, 1.0)
+
     def add_box(self, center, size, color, yaw=0.0, shades=True):
         """Axis-aligned box, optionally rotated around Y (radians)."""
         cx, cy, cz = center

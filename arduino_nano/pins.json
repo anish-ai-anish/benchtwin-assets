@@ -1,0 +1,317 @@
+{
+  "id": "arduino_nano",
+  "board": "Arduino Nano v3",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "arduino_nano.glb",
+  "pins": [
+    {
+      "name": "D1",
+      "role": "digital / UART TX",
+      "x": -16.51,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 0,
+      "alias": "TXD"
+    },
+    {
+      "name": "D0",
+      "role": "digital / UART RX",
+      "x": -13.97,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 1,
+      "alias": "RXD"
+    },
+    {
+      "name": "RESET",
+      "role": "active-low reset",
+      "x": -11.43,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 2,
+      "alias": ""
+    },
+    {
+      "name": "GND",
+      "role": "ground",
+      "x": -8.89,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 3,
+      "alias": ""
+    },
+    {
+      "name": "D2",
+      "role": "digital / ext int0",
+      "x": -6.35,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 4,
+      "alias": ""
+    },
+    {
+      "name": "D3",
+      "role": "digital PWM / ext int1",
+      "x": -3.81,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 5,
+      "alias": "~"
+    },
+    {
+      "name": "D4",
+      "role": "digital",
+      "x": -1.27,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 6,
+      "alias": ""
+    },
+    {
+      "name": "D5",
+      "role": "digital PWM",
+      "x": 1.27,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 7,
+      "alias": "~"
+    },
+    {
+      "name": "D6",
+      "role": "digital PWM",
+      "x": 3.81,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 8,
+      "alias": "~"
+    },
+    {
+      "name": "D7",
+      "role": "digital",
+      "x": 6.35,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 9,
+      "alias": ""
+    },
+    {
+      "name": "D8",
+      "role": "digital",
+      "x": 8.89,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 10,
+      "alias": ""
+    },
+    {
+      "name": "D9",
+      "role": "digital PWM",
+      "x": 11.43,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 11,
+      "alias": "~"
+    },
+    {
+      "name": "D10",
+      "role": "digital PWM / SPI SS",
+      "x": 13.97,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 12,
+      "alias": "~"
+    },
+    {
+      "name": "D11",
+      "role": "digital PWM / SPI MOSI",
+      "x": 16.51,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 13,
+      "alias": "~"
+    },
+    {
+      "name": "D12",
+      "role": "digital / SPI MISO",
+      "x": 19.05,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "lower",
+      "col": 14,
+      "alias": ""
+    },
+    {
+      "name": "D13",
+      "role": "digital / SPI SCK / LED",
+      "x": -16.51,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 0,
+      "alias": ""
+    },
+    {
+      "name": "3V3",
+      "role": "3.3V output",
+      "x": -13.97,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 1,
+      "alias": ""
+    },
+    {
+      "name": "AREF",
+      "role": "analog reference",
+      "x": -11.43,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 2,
+      "alias": ""
+    },
+    {
+      "name": "A0",
+      "role": "analog input ADC0",
+      "x": -8.89,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 3,
+      "alias": ""
+    },
+    {
+      "name": "A1",
+      "role": "analog input ADC1",
+      "x": -6.35,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 4,
+      "alias": ""
+    },
+    {
+      "name": "A2",
+      "role": "analog input ADC2",
+      "x": -3.81,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 5,
+      "alias": ""
+    },
+    {
+      "name": "A3",
+      "role": "analog input ADC3",
+      "x": -1.27,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 6,
+      "alias": ""
+    },
+    {
+      "name": "A4",
+      "role": "analog / I2C SDA",
+      "x": 1.27,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 7,
+      "alias": "SDA"
+    },
+    {
+      "name": "A5",
+      "role": "analog / I2C SCL",
+      "x": 3.81,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 8,
+      "alias": "SCL"
+    },
+    {
+      "name": "A6",
+      "role": "analog input ADC6",
+      "x": 6.35,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 9,
+      "alias": ""
+    },
+    {
+      "name": "A7",
+      "role": "analog input ADC7",
+      "x": 8.89,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 10,
+      "alias": ""
+    },
+    {
+      "name": "5V",
+      "role": "5V output",
+      "x": 11.43,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 11,
+      "alias": ""
+    },
+    {
+      "name": "GND",
+      "role": "ground",
+      "x": 13.97,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 12,
+      "alias": ""
+    },
+    {
+      "name": "VIN",
+      "role": "7-12V input",
+      "x": 16.51,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 13,
+      "alias": ""
+    },
+    {
+      "name": "NC",
+      "role": "not connected",
+      "x": 19.05,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "upper",
+      "col": 14,
+      "alias": ""
+    }
+  ],
+  "notes": "Two 15-pin rows on 2.54 mm grid; attach wire endpoints at y=10.4 mm.",
+  "plug_y_mm": 10.4
+}

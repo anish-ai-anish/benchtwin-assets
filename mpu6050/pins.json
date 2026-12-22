@@ -1,0 +1,73 @@
+{
+  "id": "mpu6050",
+  "board": "GY-521 MPU-6050 6-axis IMU",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "mpu6050.glb",
+  "pins": [
+    {
+      "name": "VCC",
+      "role": "supply_3v3_5v",
+      "x": -8.89,
+      "y": 10.4,
+      "z": -5.08
+    },
+    {
+      "name": "GND",
+      "role": "ground",
+      "x": -6.35,
+      "y": 10.4,
+      "z": -5.08
+    },
+    {
+      "name": "SCL",
+      "role": "i2c_clock",
+      "x": -3.81,
+      "y": 10.4,
+      "z": -5.08
+    },
+    {
+      "name": "SDA",
+      "role": "i2c_data",
+      "x": -1.27,
+      "y": 10.4,
+      "z": -5.08
+    },
+    {
+      "name": "XDA",
+      "role": "aux_sda",
+      "x": 1.27,
+      "y": 10.4,
+      "z": -5.08
+    },
+    {
+      "name": "XCL",
+      "role": "aux_scl",
+      "x": 3.81,
+      "y": 10.4,
+      "z": -5.08
+    },
+    {
+      "name": "AD0",
+      "role": "i2c_addr_select",
+      "x": 6.35,
+      "y": 10.4,
+      "z": -5.08
+    },
+    {
+      "name": "INT",
+      "role": "interrupt",
+      "x": 8.89,
+      "y": 10.4,
+      "z": -5.08
+    }
+  ],
+  "notes": "I2C address 0x68 (AD0=GND), 0x69 (AD0=VCC). Needs 3.3V-5V VCC; onboard regulator.",
+  "i2c_address": "0x68"
+}

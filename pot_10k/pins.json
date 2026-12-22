@@ -1,0 +1,37 @@
+{
+  "id": "pot_10k",
+  "board": "10 kOhm Rotary Potentiometer",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "pot_10k.glb",
+  "pins": [
+    {
+      "name": "1",
+      "role": "CCW_end_GND",
+      "x": -2.54,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "name": "2",
+      "role": "WIPER_output",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "name": "3",
+      "role": "CW_end_VCC",
+      "x": 2.54,
+      "y": 0.0,
+      "z": 0.0
+    }
+  ],
+  "notes": "3 pins on 2.54 mm grid: 1 = CCW, 2 = wiper, 3 = CW (shaft toward +Z)."
+}

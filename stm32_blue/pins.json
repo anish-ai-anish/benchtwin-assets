@@ -1,0 +1,377 @@
+{
+  "id": "stm32_blue",
+  "board": "STM32F103C8T6 Blue Pill",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "stm32_blue.glb",
+  "pins": [
+    {
+      "name": "3V3",
+      "role": "GPIO / 3.3V",
+      "x": -24.13,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 1
+    },
+    {
+      "name": "GND",
+      "role": "GPIO / 3.3V",
+      "x": -21.59,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 2
+    },
+    {
+      "name": "PA0",
+      "role": "GPIO / 3.3V",
+      "x": -19.05,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 3
+    },
+    {
+      "name": "PA1",
+      "role": "GPIO / 3.3V",
+      "x": -16.51,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 4
+    },
+    {
+      "name": "PA2",
+      "role": "GPIO / 3.3V",
+      "x": -13.97,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 5
+    },
+    {
+      "name": "PA3",
+      "role": "GPIO / 3.3V",
+      "x": -11.43,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 6
+    },
+    {
+      "name": "PA4",
+      "role": "GPIO / 3.3V",
+      "x": -8.89,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 7
+    },
+    {
+      "name": "PA5",
+      "role": "GPIO / 3.3V",
+      "x": -6.35,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 8
+    },
+    {
+      "name": "PA6",
+      "role": "GPIO / 3.3V",
+      "x": -3.81,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 9
+    },
+    {
+      "name": "PA7",
+      "role": "GPIO / 3.3V",
+      "x": -1.27,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 10
+    },
+    {
+      "name": "PB0",
+      "role": "GPIO / 3.3V",
+      "x": 1.27,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 11
+    },
+    {
+      "name": "PB1",
+      "role": "GPIO / 3.3V",
+      "x": 3.81,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 12
+    },
+    {
+      "name": "PB2",
+      "role": "GPIO / 3.3V",
+      "x": 6.35,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 13
+    },
+    {
+      "name": "PB10",
+      "role": "GPIO / 3.3V",
+      "x": 8.89,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 14
+    },
+    {
+      "name": "PB11",
+      "role": "GPIO / 3.3V",
+      "x": 11.43,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 15
+    },
+    {
+      "name": "PB12",
+      "role": "GPIO / 3.3V",
+      "x": 13.97,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 16
+    },
+    {
+      "name": "PB13",
+      "role": "GPIO / 3.3V",
+      "x": 16.51,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 17
+    },
+    {
+      "name": "PB14",
+      "role": "GPIO / 3.3V",
+      "x": 19.05,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 18
+    },
+    {
+      "name": "PB15",
+      "role": "GPIO / 3.3V",
+      "x": 21.59,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 19
+    },
+    {
+      "name": "PA8",
+      "role": "GPIO / 3.3V",
+      "x": 24.13,
+      "y": 10.4,
+      "z": -8.89,
+      "row": "left",
+      "col": 20
+    },
+    {
+      "name": "PA9",
+      "role": "USART1 TX",
+      "x": -24.13,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 21
+    },
+    {
+      "name": "PA10",
+      "role": "USART1 RX",
+      "x": -21.59,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 22
+    },
+    {
+      "name": "PA11",
+      "role": "GPIO / 3.3V",
+      "x": -19.05,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 23
+    },
+    {
+      "name": "PA12",
+      "role": "GPIO / 3.3V",
+      "x": -16.51,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 24
+    },
+    {
+      "name": "PA13",
+      "role": "SWDIO",
+      "x": -13.97,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 25
+    },
+    {
+      "name": "PA14",
+      "role": "SWCLK",
+      "x": -11.43,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 26
+    },
+    {
+      "name": "PA15",
+      "role": "GPIO / 3.3V",
+      "x": -8.89,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 27
+    },
+    {
+      "name": "PB3",
+      "role": "GPIO / 3.3V",
+      "x": -6.35,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 28
+    },
+    {
+      "name": "PB4",
+      "role": "GPIO / 3.3V",
+      "x": -3.81,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 29
+    },
+    {
+      "name": "PB5",
+      "role": "GPIO / 3.3V",
+      "x": -1.27,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 30
+    },
+    {
+      "name": "PB6",
+      "role": "GPIO / 3.3V",
+      "x": 1.27,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 31
+    },
+    {
+      "name": "PB7",
+      "role": "GPIO / 3.3V",
+      "x": 3.81,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 32
+    },
+    {
+      "name": "PB8",
+      "role": "GPIO / 3.3V",
+      "x": 6.35,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 33
+    },
+    {
+      "name": "PB9",
+      "role": "GPIO / 3.3V",
+      "x": 8.89,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 34
+    },
+    {
+      "name": "5V",
+      "role": "GPIO / 3.3V",
+      "x": 11.43,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 35
+    },
+    {
+      "name": "GND",
+      "role": "GPIO / 3.3V",
+      "x": 13.97,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 36
+    },
+    {
+      "name": "3V3",
+      "role": "GPIO / 3.3V",
+      "x": 16.51,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 37
+    },
+    {
+      "name": "NRST",
+      "role": "active-low reset",
+      "x": 19.05,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 38
+    },
+    {
+      "name": "BOOT0",
+      "role": "boot mode select (0 = flash, 1 = system bootloader)",
+      "x": 21.59,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 39
+    },
+    {
+      "name": "VBAT",
+      "role": "GPIO / 3.3V",
+      "x": 24.13,
+      "y": 10.4,
+      "z": 8.89,
+      "row": "right",
+      "col": 40
+    }
+  ],
+  "notes": "2x20 headers on 2.54 mm grid; 3.3 V logic, 5 V tolerant on some pins. Bootloader: BOOT0=1, BOOT1=0, then RESET.",
+  "plug_y_mm": 10.4
+}

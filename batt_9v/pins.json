@@ -1,0 +1,32 @@
+{
+  "id": "batt_9v",
+  "board": "9V PP3 Alkaline Battery",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": false,
+  "pitch_mm": 14.0,
+  "glb": "batt_9v.glb",
+  "pins": [
+    {
+      "name": "+",
+      "role": "positive_terminal",
+      "x": -7.0,
+      "y": 49.4,
+      "z": 0.0
+    },
+    {
+      "name": "-",
+      "role": "negative_terminal",
+      "x": 7.0,
+      "y": 49.4,
+      "z": 0.0
+    }
+  ],
+  "notes": "Snap terminals 14 mm apart. Fresh battery ~9.6V, nominal 9V. Regulate before feeding logic.",
+  "nominal_voltage_v": 9.0,
+  "fresh_voltage_v": 9.6
+}

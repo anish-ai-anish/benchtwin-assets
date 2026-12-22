@@ -1,0 +1,44 @@
+{
+  "id": "btn_tact",
+  "board": "6x6mm Tactile Pushbutton",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": false,
+  "pitch_mm": null,
+  "glb": "btn_tact.glb",
+  "pins": [
+    {
+      "name": "1",
+      "role": "switch_contact_A",
+      "x": -3.25,
+      "y": 0.0,
+      "z": 2.25
+    },
+    {
+      "name": "2",
+      "role": "switch_contact_A",
+      "x": 3.25,
+      "y": 0.0,
+      "z": 2.25
+    },
+    {
+      "name": "3",
+      "role": "switch_contact_B",
+      "x": -3.25,
+      "y": 0.0,
+      "z": -2.25
+    },
+    {
+      "name": "4",
+      "role": "switch_contact_B",
+      "x": 3.25,
+      "y": 0.0,
+      "z": -2.25
+    }
+  ],
+  "notes": "Non-2.54 footprint: 6.5 mm (X) x 4.5 mm (Z) leg spacing. Pins 1-2 and 3-4 are internally paired; press bridges A and B."
+}

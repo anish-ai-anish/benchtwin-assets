@@ -1,0 +1,42 @@
+{
+  "id": "servo_sg90",
+  "board": "SG90 Micro Servo",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "servo_sg90.glb",
+  "pins": [
+    {
+      "name": "GND",
+      "role": "ground_brown",
+      "x": -2.54,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "name": "VCC",
+      "role": "supply_4v8_6v_red",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "name": "SIG",
+      "role": "pwm_signal_orange",
+      "x": 2.54,
+      "y": 0.0,
+      "z": 0.0
+    }
+  ],
+  "notes": "50 Hz PWM, 1-2 ms pulse = 0-180 deg. 4.8-6V supply. Brown=GND, Red=VCC, Orange=SIG.",
+  "pwm_hz": 50,
+  "pulse_ms": [
+    1,
+    2
+  ]
+}

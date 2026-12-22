@@ -1,0 +1,32 @@
+{
+  "id": "ldr_5mm",
+  "board": "5mm CdS Photoresistor (LDR)",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "ldr_5mm.glb",
+  "pins": [
+    {
+      "name": "A",
+      "role": "resistive_terminal",
+      "x": -1.27,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "name": "B",
+      "role": "resistive_terminal",
+      "x": 1.27,
+      "y": 0.0,
+      "z": 0.0
+    }
+  ],
+  "notes": "Non-polarized. Use in voltage divider with res_10k: LDR to VCC, 10k to GND, tap at junction to analog pin.",
+  "light_resistance_ohm": 1000,
+  "dark_resistance_mohm": 10
+}

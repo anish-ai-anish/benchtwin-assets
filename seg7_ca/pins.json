@@ -1,0 +1,89 @@
+{
+  "id": "seg7_ca",
+  "board": "0.56in Common-Anode 7-Segment (Red)",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "seg7_ca.glb",
+  "pins": [
+    {
+      "name": "1",
+      "role": "E",
+      "x": -5.08,
+      "y": 0.0,
+      "z": 7.62
+    },
+    {
+      "name": "2",
+      "role": "D",
+      "x": -2.54,
+      "y": 0.0,
+      "z": 7.62
+    },
+    {
+      "name": "3",
+      "role": "CA",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 7.62
+    },
+    {
+      "name": "4",
+      "role": "C",
+      "x": 2.54,
+      "y": 0.0,
+      "z": 7.62
+    },
+    {
+      "name": "5",
+      "role": "DP",
+      "x": 5.08,
+      "y": 0.0,
+      "z": 7.62
+    },
+    {
+      "name": "6",
+      "role": "B",
+      "x": -5.08,
+      "y": 0.0,
+      "z": -7.62
+    },
+    {
+      "name": "7",
+      "role": "A",
+      "x": -2.54,
+      "y": 0.0,
+      "z": -7.62
+    },
+    {
+      "name": "8",
+      "role": "CA",
+      "x": 0.0,
+      "y": 0.0,
+      "z": -7.62
+    },
+    {
+      "name": "9",
+      "role": "F",
+      "x": 2.54,
+      "y": 0.0,
+      "z": -7.62
+    },
+    {
+      "name": "10",
+      "role": "G",
+      "x": 5.08,
+      "y": 0.0,
+      "z": -7.62
+    }
+  ],
+  "notes": "Common anode: pins 3 & 8 to +5V. Segments are LOW-active cathodes - drive through res_220.",
+  "type": "common_anode",
+  "forward_voltage_v": 2.0,
+  "forward_current_ma": 20
+}

@@ -1,0 +1,37 @@
+{
+  "id": "mosfet_irf540",
+  "board": "IRF540 N-Channel MOSFET (TO-220)",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "mosfet_irf540.glb",
+  "pins": [
+    {
+      "name": "G",
+      "role": "gate",
+      "x": -2.54,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "name": "D",
+      "role": "drain",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "name": "S",
+      "role": "source",
+      "x": 2.54,
+      "y": 0.0,
+      "z": 0.0
+    }
+  ],
+  "notes": "Front face (-Z), leads down: G, D, S. Gate needs a 10k pull-down (res_10k) to stay off."
+}

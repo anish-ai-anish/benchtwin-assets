@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>BenchTwin Lite</title><link rel="stylesheet" href="style.css"></head><body>
+<div id="app">
+<aside id="left">
+ <div class="row"><span id="ram" class="pill">GC 0 KB</span><button id="sweep">Sweep</button></div>
+ <div class="row"><input id="repo" placeholder="GitHub raw base URL"><button id="load">Load</button></div>
+ <input id="search" placeholder="Search parts">
+ <div id="chips"></div>
+ <div id="grid"></div>
+ <div class="row"><button id="wire" class="grow">Wire off</button><button id="clear" class="grow">Clear</button></div>
+</aside>
+<main id="stage"><canvas id="gl"></canvas>
+ <span class="vl" style="left:8px">Perspective</span><span class="vl" style="left:calc(64% + 8px)">Top</span><span class="vl" style="left:calc(64% + 8px);top:calc(50% + 8px)">Front</span>
+ <i class="split v"></i><i class="split h"></i><div id="hint">Tap a part to place it. Drag to orbit, pinch to zoom.</div>
+</main>
+<aside id="right">
+ <div id="meter"><div><b id="volt">0.00</b><small>V</small></div><div><b id="amp">0.0</b><small>mA</small></div><p>Nominal ratings, not a circuit simulation</p></div>
+ <h3 id="selName">No part selected</h3><div id="pins"></div><div id="arc"></div>
+ <h3>Wires</h3><div id="log"></div>
+</aside>
+<footer id="dock"><nav><button data-t="code">Code</button><button data-t="serial">Serial</button><button data-t="schem">Schematic</button></nav>
+ <pre id="code"></pre><pre id="serial"></pre><div id="schem"></div></footer>
+</div>
+<div id="rotate">Rotate to landscape</div>
+<script src="app.js"></script></body></html>

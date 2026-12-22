@@ -1,0 +1,33 @@
+{
+  "id": "lipo_1s",
+  "board": "1S 3.7V LiPo Pouch (JST-PH)",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": false,
+  "pitch_mm": 2.0,
+  "glb": "lipo_1s.glb",
+  "pins": [
+    {
+      "name": "+",
+      "role": "positive_3v7",
+      "x": 21.0,
+      "y": 2.0,
+      "z": -1.0
+    },
+    {
+      "name": "-",
+      "role": "negative",
+      "x": 21.0,
+      "y": 2.0,
+      "z": 1.0
+    }
+  ],
+  "notes": "JST-PH 2.0 mm pitch, NOT breadboard compatible. Nominal 3.7V, full 4.2V, cutoff 3.0V. Charge only with TP4056/CC-CV. Never short, puncture, or charge unattended.",
+  "nominal_voltage_v": 3.7,
+  "full_voltage_v": 4.2,
+  "cutoff_voltage_v": 3.0
+}

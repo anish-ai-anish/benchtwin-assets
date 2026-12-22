@@ -1,0 +1,287 @@
+{
+  "units": "mm",
+  "pitch_mm": 2.54,
+  "components": [
+    {
+      "index": 1,
+      "id": "arduino_uno",
+      "glb": "arduino_uno/arduino_uno.glb",
+      "pins": "arduino_uno/pins.json",
+      "starter": "arduino_uno/arduino_uno_starter.ino"
+    },
+    {
+      "index": 2,
+      "id": "arduino_nano",
+      "glb": "arduino_nano/arduino_nano.glb",
+      "pins": "arduino_nano/pins.json",
+      "starter": "arduino_nano/arduino_nano_starter.ino"
+    },
+    {
+      "index": 3,
+      "id": "esp32_s3",
+      "glb": "esp32_s3/esp32_s3.glb",
+      "pins": "esp32_s3/pins.json",
+      "starter": "esp32_s3/esp32_s3_starter.ino"
+    },
+    {
+      "index": 4,
+      "id": "rp_pico",
+      "glb": "rp_pico/rp_pico.glb",
+      "pins": "rp_pico/pins.json",
+      "starter": "rp_pico/rp_pico_spec.md"
+    },
+    {
+      "index": 5,
+      "id": "stm32_blue",
+      "glb": "stm32_blue/stm32_blue.glb",
+      "pins": "stm32_blue/pins.json",
+      "starter": "stm32_blue/stm32_blue_starter.ino"
+    },
+    {
+      "index": 6,
+      "id": "attiny85",
+      "glb": "attiny85/attiny85.glb",
+      "pins": "attiny85/pins.json",
+      "starter": "attiny85/attiny85_starter.ino"
+    },
+    {
+      "index": 7,
+      "id": "breadboard_830",
+      "glb": "breadboard_830/breadboard_830.glb",
+      "pins": "breadboard_830/pins.json",
+      "starter": "breadboard_830/breadboard_830_spec.md"
+    },
+    {
+      "index": 8,
+      "id": "breadboard_400",
+      "glb": "breadboard_400/breadboard_400.glb",
+      "pins": "breadboard_400/pins.json",
+      "starter": "breadboard_400/breadboard_400_spec.md"
+    },
+    {
+      "index": 9,
+      "id": "flex_wire_arc",
+      "glb": "flex_wire_arc/flex_wire_arc.glb",
+      "pins": "flex_wire_arc/pins.json",
+      "starter": "flex_wire_arc/flex_wire_arc_spec.md",
+      "spline_arc": "flex_wire_arc/spline_arc.json"
+    },
+    {
+      "index": 10,
+      "id": "jumper_dupont",
+      "glb": "jumper_dupont/jumper_dupont.glb",
+      "pins": "jumper_dupont/pins.json",
+      "starter": "jumper_dupont/jumper_dupont_spec.md"
+    },
+    {
+      "index": 11,
+      "id": "res_220",
+      "glb": "res_220/res_220.glb",
+      "pins": "res_220/pins.json",
+      "starter": "res_220/res_220_spec.md"
+    },
+    {
+      "index": 12,
+      "id": "res_1k",
+      "glb": "res_1k/res_1k.glb",
+      "pins": "res_1k/pins.json",
+      "starter": "res_1k/res_1k_spec.md"
+    },
+    {
+      "index": 13,
+      "id": "res_10k",
+      "glb": "res_10k/res_10k.glb",
+      "pins": "res_10k/pins.json",
+      "starter": "res_10k/res_10k_spec.md"
+    },
+    {
+      "index": 14,
+      "id": "cap_100u",
+      "glb": "cap_100u/cap_100u.glb",
+      "pins": "cap_100u/pins.json",
+      "starter": "cap_100u/cap_100u_spec.md"
+    },
+    {
+      "index": 15,
+      "id": "cap_ceramic",
+      "glb": "cap_ceramic/cap_ceramic.glb",
+      "pins": "cap_ceramic/pins.json",
+      "starter": "cap_ceramic/cap_ceramic_spec.md"
+    },
+    {
+      "index": 16,
+      "id": "inductor_100u",
+      "glb": "inductor_100u/inductor_100u.glb",
+      "pins": "inductor_100u/pins.json",
+      "starter": "inductor_100u/inductor_100u_spec.md"
+    },
+    {
+      "index": 17,
+      "id": "diode_1n4007",
+      "glb": "diode_1n4007/diode_1n4007.glb",
+      "pins": "diode_1n4007/pins.json",
+      "starter": "diode_1n4007/diode_1n4007_spec.md"
+    },
+    {
+      "index": 18,
+      "id": "zener_5v1",
+      "glb": "zener_5v1/zener_5v1.glb",
+      "pins": "zener_5v1/pins.json",
+      "starter": "zener_5v1/zener_5v1_spec.md"
+    },
+    {
+      "index": 19,
+      "id": "npn_2n2222",
+      "glb": "npn_2n2222/npn_2n2222.glb",
+      "pins": "npn_2n2222/pins.json",
+      "starter": "npn_2n2222/npn_2n2222_spec.md"
+    },
+    {
+      "index": 20,
+      "id": "pnp_2n3906",
+      "glb": "pnp_2n3906/pnp_2n3906.glb",
+      "pins": "pnp_2n3906/pins.json",
+      "starter": "pnp_2n3906/pnp_2n3906_spec.md"
+    },
+    {
+      "index": 21,
+      "id": "mosfet_irf540",
+      "glb": "mosfet_irf540/mosfet_irf540.glb",
+      "pins": "mosfet_irf540/pins.json",
+      "starter": "mosfet_irf540/mosfet_irf540_spec.md"
+    },
+    {
+      "index": 22,
+      "id": "ne555_ic",
+      "glb": "ne555_ic/ne555_ic.glb",
+      "pins": "ne555_ic/pins.json",
+      "starter": "ne555_ic/ne555_ic_spec.md"
+    },
+    {
+      "index": 23,
+      "id": "led_red",
+      "glb": "led_red/led_red.glb",
+      "pins": "led_red/pins.json",
+      "starter": "led_red/led_red_spec.md"
+    },
+    {
+      "index": 24,
+      "id": "led_green",
+      "glb": "led_green/led_green.glb",
+      "pins": "led_green/pins.json",
+      "starter": "led_green/led_green_spec.md"
+    },
+    {
+      "index": 25,
+      "id": "btn_tact",
+      "glb": "btn_tact/btn_tact.glb",
+      "pins": "btn_tact/pins.json",
+      "starter": "btn_tact/btn_tact_spec.md"
+    },
+    {
+      "index": 26,
+      "id": "pot_10k",
+      "glb": "pot_10k/pot_10k.glb",
+      "pins": "pot_10k/pins.json",
+      "starter": "pot_10k/pot_10k_spec.md"
+    },
+    {
+      "index": 27,
+      "id": "hc_sr04",
+      "glb": "hc_sr04/hc_sr04.glb",
+      "pins": "hc_sr04/pins.json",
+      "starter": "hc_sr04/hc_sr04_starter.ino"
+    },
+    {
+      "index": 28,
+      "id": "mpu6050",
+      "glb": "mpu6050/mpu6050.glb",
+      "pins": "mpu6050/pins.json",
+      "starter": "mpu6050/mpu6050_starter.ino"
+    },
+    {
+      "index": 29,
+      "id": "dht22",
+      "glb": "dht22/dht22.glb",
+      "pins": "dht22/pins.json",
+      "starter": "dht22/dht22_starter.ino"
+    },
+    {
+      "index": 30,
+      "id": "ldr_5mm",
+      "glb": "ldr_5mm/ldr_5mm.glb",
+      "pins": "ldr_5mm/pins.json",
+      "starter": "ldr_5mm/ldr_5mm_spec.md"
+    },
+    {
+      "index": 31,
+      "id": "oled_ssd1306",
+      "glb": "oled_ssd1306/oled_ssd1306.glb",
+      "pins": "oled_ssd1306/pins.json",
+      "starter": "oled_ssd1306/oled_ssd1306_starter.ino"
+    },
+    {
+      "index": 32,
+      "id": "seg7_ca",
+      "glb": "seg7_ca/seg7_ca.glb",
+      "pins": "seg7_ca/pins.json",
+      "starter": "seg7_ca/seg7_ca_spec.md"
+    },
+    {
+      "index": 33,
+      "id": "buzzer_5v",
+      "glb": "buzzer_5v/buzzer_5v.glb",
+      "pins": "buzzer_5v/pins.json",
+      "starter": "buzzer_5v/buzzer_5v_starter.ino"
+    },
+    {
+      "index": 34,
+      "id": "lipo_1s",
+      "glb": "lipo_1s/lipo_1s.glb",
+      "pins": "lipo_1s/pins.json",
+      "starter": "lipo_1s/lipo_1s_spec.md"
+    },
+    {
+      "index": 35,
+      "id": "batt_9v",
+      "glb": "batt_9v/batt_9v.glb",
+      "pins": "batt_9v/pins.json",
+      "starter": "batt_9v/batt_9v_spec.md"
+    },
+    {
+      "index": 36,
+      "id": "buck_lm2596",
+      "glb": "buck_lm2596/buck_lm2596.glb",
+      "pins": "buck_lm2596/pins.json",
+      "starter": "buck_lm2596/buck_lm2596_spec.md"
+    },
+    {
+      "index": 37,
+      "id": "bldc_1000kv",
+      "glb": "bldc_1000kv/bldc_1000kv.glb",
+      "pins": "bldc_1000kv/pins.json",
+      "starter": "bldc_1000kv/bldc_1000kv_spec.md"
+    },
+    {
+      "index": 38,
+      "id": "servo_sg90",
+      "glb": "servo_sg90/servo_sg90.glb",
+      "pins": "servo_sg90/pins.json",
+      "starter": "servo_sg90/servo_sg90_starter.ino"
+    },
+    {
+      "index": 39,
+      "id": "l298n",
+      "glb": "l298n/l298n.glb",
+      "pins": "l298n/pins.json",
+      "starter": "l298n/l298n_starter.ino"
+    },
+    {
+      "index": 40,
+      "id": "relay_5v",
+      "glb": "relay_5v/relay_5v.glb",
+      "pins": "relay_5v/pins.json",
+      "starter": "relay_5v/relay_5v_starter.ino"
+    }
+  ]
+}

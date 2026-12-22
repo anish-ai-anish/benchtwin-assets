@@ -1,0 +1,60 @@
+{
+  "id": "relay_5v",
+  "board": "5V Single-Channel Relay Module",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "relay_5v.glb",
+  "pins": [
+    {
+      "name": "VCC",
+      "role": "supply_5v",
+      "x": -20.32,
+      "y": 10.4,
+      "z": 9.0
+    },
+    {
+      "name": "GND",
+      "role": "ground",
+      "x": -17.78,
+      "y": 10.4,
+      "z": 9.0
+    },
+    {
+      "name": "IN",
+      "role": "trigger_active_low",
+      "x": -15.24,
+      "y": 10.4,
+      "z": 9.0
+    },
+    {
+      "name": "COM",
+      "role": "common_contact",
+      "x": 18.0,
+      "y": 9.75,
+      "z": -5.08
+    },
+    {
+      "name": "NO",
+      "role": "normally_open",
+      "x": 18.0,
+      "y": 9.75,
+      "z": 0.0
+    },
+    {
+      "name": "NC",
+      "role": "normally_closed",
+      "x": 18.0,
+      "y": 9.75,
+      "z": 5.08
+    }
+  ],
+  "notes": "IN is ACTIVE-LOW (LOW energizes relay). Contacts rated 10A 250VAC/30VDC. MAINS SAFETY: cover terminals, never touch live parts.",
+  "contact_rating": "10A 250VAC / 30VDC",
+  "trigger": "active_low"
+}

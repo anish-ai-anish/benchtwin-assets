@@ -1,0 +1,32 @@
+{
+  "id": "zener_5v1",
+  "board": "5.1V Zener Diode (0.5W)",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "zener_5v1.glb",
+  "pins": [
+    {
+      "name": "A",
+      "role": "anode",
+      "x": -3.81,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "name": "K",
+      "role": "cathode_banded",
+      "x": 3.81,
+      "y": 0.0,
+      "z": 0.0
+    }
+  ],
+  "notes": "Black band marks cathode (K). Reverse-biased clamp at ~5.1 V; needs a series resistor.",
+  "span_mm": 7.62,
+  "zener_voltage_v": 5.1
+}

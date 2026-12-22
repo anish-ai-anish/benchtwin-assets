@@ -1,0 +1,32 @@
+{
+  "id": "cap_ceramic",
+  "board": "100 nF Ceramic Disc Capacitor",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "cap_ceramic.glb",
+  "pins": [
+    {
+      "name": "A",
+      "role": "ceramic_lead_non_polarized",
+      "x": -2.54,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "name": "B",
+      "role": "ceramic_lead_non_polarized",
+      "x": 2.54,
+      "y": 0.0,
+      "z": 0.0
+    }
+  ],
+  "notes": "Non-polarized; 5.08 mm lead span = 2 x 2.54 mm grid holes.",
+  "span_mm": 5.08,
+  "capacitance_nf": 100
+}

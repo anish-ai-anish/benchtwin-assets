@@ -1,0 +1,377 @@
+{
+  "id": "esp32_s3",
+  "board": "ESP32-S3-DevKitC-1",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "esp32_s3.glb",
+  "pins": [
+    {
+      "name": "3V3",
+      "role": "3.3V regulated output",
+      "x": -10.16,
+      "y": 10.4,
+      "z": -22.86,
+      "row": "left",
+      "col": 0
+    },
+    {
+      "name": "EN",
+      "role": "active-high chip enable",
+      "x": -10.16,
+      "y": 10.4,
+      "z": -20.32,
+      "row": "left",
+      "col": 1
+    },
+    {
+      "name": "GPIO4",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": -17.78,
+      "row": "left",
+      "col": 2
+    },
+    {
+      "name": "GPIO5",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": -15.24,
+      "row": "left",
+      "col": 3
+    },
+    {
+      "name": "GPIO6",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": -12.7,
+      "row": "left",
+      "col": 4
+    },
+    {
+      "name": "GPIO7",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": -10.16,
+      "row": "left",
+      "col": 5
+    },
+    {
+      "name": "GPIO15",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "left",
+      "col": 6
+    },
+    {
+      "name": "GPIO16",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": -5.08,
+      "row": "left",
+      "col": 7
+    },
+    {
+      "name": "GPIO17",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": -2.54,
+      "row": "left",
+      "col": 8
+    },
+    {
+      "name": "GPIO18",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": 0.0,
+      "row": "left",
+      "col": 9
+    },
+    {
+      "name": "GPIO8",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": 2.54,
+      "row": "left",
+      "col": 10
+    },
+    {
+      "name": "GPIO3",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": 5.08,
+      "row": "left",
+      "col": 11
+    },
+    {
+      "name": "GPIO46",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "left",
+      "col": 12
+    },
+    {
+      "name": "GPIO9",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": 10.16,
+      "row": "left",
+      "col": 13
+    },
+    {
+      "name": "GPIO10",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": 12.7,
+      "row": "left",
+      "col": 14
+    },
+    {
+      "name": "GPIO11",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": 15.24,
+      "row": "left",
+      "col": 15
+    },
+    {
+      "name": "GPIO12",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": 17.78,
+      "row": "left",
+      "col": 16
+    },
+    {
+      "name": "GPIO13",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": 20.32,
+      "row": "left",
+      "col": 17
+    },
+    {
+      "name": "GPIO14",
+      "role": "GPIO / digital IO",
+      "x": -10.16,
+      "y": 10.4,
+      "z": 22.86,
+      "row": "left",
+      "col": 18
+    },
+    {
+      "name": "GND",
+      "role": "ground",
+      "x": -10.16,
+      "y": 10.4,
+      "z": 25.4,
+      "row": "left",
+      "col": 19
+    },
+    {
+      "name": "GND",
+      "role": "ground",
+      "x": 10.16,
+      "y": 10.4,
+      "z": -22.86,
+      "row": "right",
+      "col": 0
+    },
+    {
+      "name": "GPIO19",
+      "role": "GPIO / digital IO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": -20.32,
+      "row": "right",
+      "col": 1
+    },
+    {
+      "name": "GPIO20",
+      "role": "GPIO / digital IO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": -17.78,
+      "row": "right",
+      "col": 2
+    },
+    {
+      "name": "GPIO21",
+      "role": "GPIO / digital IO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": -15.24,
+      "row": "right",
+      "col": 3
+    },
+    {
+      "name": "GPIO45",
+      "role": "GPIO / digital IO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": -12.7,
+      "row": "right",
+      "col": 4
+    },
+    {
+      "name": "GPIO47",
+      "role": "GPIO / digital IO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": -10.16,
+      "row": "right",
+      "col": 5
+    },
+    {
+      "name": "GPIO48",
+      "role": "onboard RGB LED / GPIO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": -7.62,
+      "row": "right",
+      "col": 6
+    },
+    {
+      "name": "GPIO38",
+      "role": "GPIO / digital IO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": -5.08,
+      "row": "right",
+      "col": 7
+    },
+    {
+      "name": "GPIO39",
+      "role": "GPIO / digital IO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": -2.54,
+      "row": "right",
+      "col": 8
+    },
+    {
+      "name": "GPIO40",
+      "role": "GPIO / digital IO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": 0.0,
+      "row": "right",
+      "col": 9
+    },
+    {
+      "name": "GPIO41",
+      "role": "GPIO / digital IO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": 2.54,
+      "row": "right",
+      "col": 10
+    },
+    {
+      "name": "GPIO42",
+      "role": "GPIO / digital IO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": 5.08,
+      "row": "right",
+      "col": 11
+    },
+    {
+      "name": "GPIO43",
+      "role": "UART0 TX",
+      "x": 10.16,
+      "y": 10.4,
+      "z": 7.62,
+      "row": "right",
+      "col": 12
+    },
+    {
+      "name": "GPIO44",
+      "role": "UART0 RX",
+      "x": 10.16,
+      "y": 10.4,
+      "z": 10.16,
+      "row": "right",
+      "col": 13
+    },
+    {
+      "name": "GPIO2",
+      "role": "GPIO / digital IO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": 12.7,
+      "row": "right",
+      "col": 14
+    },
+    {
+      "name": "GPIO1",
+      "role": "GPIO / digital IO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": 15.24,
+      "row": "right",
+      "col": 15
+    },
+    {
+      "name": "GPIO0",
+      "role": "BOOT strap (LOW = download)",
+      "x": 10.16,
+      "y": 10.4,
+      "z": 17.78,
+      "row": "right",
+      "col": 16
+    },
+    {
+      "name": "GPIO26",
+      "role": "GPIO / digital IO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": 20.32,
+      "row": "right",
+      "col": 17
+    },
+    {
+      "name": "GPIO27",
+      "role": "GPIO / digital IO",
+      "x": 10.16,
+      "y": 10.4,
+      "z": 22.86,
+      "row": "right",
+      "col": 18
+    },
+    {
+      "name": "5V",
+      "role": "5V USB input",
+      "x": 10.16,
+      "y": 10.4,
+      "z": 25.4,
+      "row": "right",
+      "col": 19
+    }
+  ],
+  "notes": "2x20 pins along Z on 2.54 mm grid; 3.3V logic (NOT 5V tolerant). Hold GPIO0 LOW while pressing RESET for download mode.",
+  "plug_y_mm": 10.4
+}

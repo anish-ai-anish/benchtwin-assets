@@ -1,0 +1,80 @@
+{
+  "id": "ne555_ic",
+  "board": "NE555 Timer IC (DIP-8)",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "ne555_ic.glb",
+  "pins": [
+    {
+      "name": "GND",
+      "role": "ground",
+      "x": -3.81,
+      "y": 0.0,
+      "z": 4.2,
+      "dip_pin": 1
+    },
+    {
+      "name": "TRIG",
+      "role": "trigger (< 1/3 VCC starts output)",
+      "x": -1.27,
+      "y": 0.0,
+      "z": 4.2,
+      "dip_pin": 2
+    },
+    {
+      "name": "OUT",
+      "role": "push-pull output, ~200 mA",
+      "x": 1.27,
+      "y": 0.0,
+      "z": 4.2,
+      "dip_pin": 3
+    },
+    {
+      "name": "RESET",
+      "role": "active-low reset, tie to VCC",
+      "x": 3.81,
+      "y": 0.0,
+      "z": 4.2,
+      "dip_pin": 4
+    },
+    {
+      "name": "CTRL",
+      "role": "control voltage, bypass with 10 nF",
+      "x": 3.81,
+      "y": 0.0,
+      "z": -4.2,
+      "dip_pin": 5
+    },
+    {
+      "name": "THRES",
+      "role": "threshold (> 2/3 VCC ends output)",
+      "x": 1.27,
+      "y": 0.0,
+      "z": -4.2,
+      "dip_pin": 6
+    },
+    {
+      "name": "DISCH",
+      "role": "discharge transistor collector",
+      "x": -1.27,
+      "y": 0.0,
+      "z": -4.2,
+      "dip_pin": 7
+    },
+    {
+      "name": "VCC",
+      "role": "4.5-16V supply",
+      "x": -3.81,
+      "y": 0.0,
+      "z": -4.2,
+      "dip_pin": 8
+    }
+  ],
+  "notes": "DIP-8, 2.54 mm pitch, notch at -X end; pin 1 at (-3.81, 0, +4.2)."
+}

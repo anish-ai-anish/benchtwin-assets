@@ -1,0 +1,6849 @@
+{
+  "id": "breadboard_830",
+  "board": "830-Point Breadboard",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left to right",
+    "y": "up, component underside = 0",
+    "z": "top to bottom in top-down view"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "glb": "breadboard_830.glb",
+  "pins": [
+    {
+      "name": "a1",
+      "role": "terminal_strip_a",
+      "x": -76.2,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a1_column_1"
+    },
+    {
+      "name": "b1",
+      "role": "terminal_strip_b",
+      "x": -76.2,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b1_column_1"
+    },
+    {
+      "name": "c1",
+      "role": "terminal_strip_c",
+      "x": -76.2,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c1_column_1"
+    },
+    {
+      "name": "d1",
+      "role": "terminal_strip_d",
+      "x": -76.2,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d1_column_1"
+    },
+    {
+      "name": "e1",
+      "role": "terminal_strip_e",
+      "x": -76.2,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e1_column_1"
+    },
+    {
+      "name": "f1",
+      "role": "terminal_strip_f",
+      "x": -76.2,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f1_column_1"
+    },
+    {
+      "name": "g1",
+      "role": "terminal_strip_g",
+      "x": -76.2,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g1_column_1"
+    },
+    {
+      "name": "h1",
+      "role": "terminal_strip_h",
+      "x": -76.2,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h1_column_1"
+    },
+    {
+      "name": "i1",
+      "role": "terminal_strip_i",
+      "x": -76.2,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i1_column_1"
+    },
+    {
+      "name": "j1",
+      "role": "terminal_strip_j",
+      "x": -76.2,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j1_column_1"
+    },
+    {
+      "name": "+t1",
+      "role": "power_rail_positive",
+      "x": -76.2,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t1",
+      "role": "power_rail_negative",
+      "x": -76.2,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b1",
+      "role": "power_rail_negative",
+      "x": -76.2,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b1",
+      "role": "power_rail_positive",
+      "x": -76.2,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a2",
+      "role": "terminal_strip_a",
+      "x": -73.66,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a2_column_2"
+    },
+    {
+      "name": "b2",
+      "role": "terminal_strip_b",
+      "x": -73.66,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b2_column_2"
+    },
+    {
+      "name": "c2",
+      "role": "terminal_strip_c",
+      "x": -73.66,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c2_column_2"
+    },
+    {
+      "name": "d2",
+      "role": "terminal_strip_d",
+      "x": -73.66,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d2_column_2"
+    },
+    {
+      "name": "e2",
+      "role": "terminal_strip_e",
+      "x": -73.66,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e2_column_2"
+    },
+    {
+      "name": "f2",
+      "role": "terminal_strip_f",
+      "x": -73.66,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f2_column_2"
+    },
+    {
+      "name": "g2",
+      "role": "terminal_strip_g",
+      "x": -73.66,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g2_column_2"
+    },
+    {
+      "name": "h2",
+      "role": "terminal_strip_h",
+      "x": -73.66,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h2_column_2"
+    },
+    {
+      "name": "i2",
+      "role": "terminal_strip_i",
+      "x": -73.66,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i2_column_2"
+    },
+    {
+      "name": "j2",
+      "role": "terminal_strip_j",
+      "x": -73.66,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j2_column_2"
+    },
+    {
+      "name": "+t2",
+      "role": "power_rail_positive",
+      "x": -73.66,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t2",
+      "role": "power_rail_negative",
+      "x": -73.66,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b2",
+      "role": "power_rail_negative",
+      "x": -73.66,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b2",
+      "role": "power_rail_positive",
+      "x": -73.66,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a3",
+      "role": "terminal_strip_a",
+      "x": -71.12,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a3_column_3"
+    },
+    {
+      "name": "b3",
+      "role": "terminal_strip_b",
+      "x": -71.12,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b3_column_3"
+    },
+    {
+      "name": "c3",
+      "role": "terminal_strip_c",
+      "x": -71.12,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c3_column_3"
+    },
+    {
+      "name": "d3",
+      "role": "terminal_strip_d",
+      "x": -71.12,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d3_column_3"
+    },
+    {
+      "name": "e3",
+      "role": "terminal_strip_e",
+      "x": -71.12,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e3_column_3"
+    },
+    {
+      "name": "f3",
+      "role": "terminal_strip_f",
+      "x": -71.12,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f3_column_3"
+    },
+    {
+      "name": "g3",
+      "role": "terminal_strip_g",
+      "x": -71.12,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g3_column_3"
+    },
+    {
+      "name": "h3",
+      "role": "terminal_strip_h",
+      "x": -71.12,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h3_column_3"
+    },
+    {
+      "name": "i3",
+      "role": "terminal_strip_i",
+      "x": -71.12,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i3_column_3"
+    },
+    {
+      "name": "j3",
+      "role": "terminal_strip_j",
+      "x": -71.12,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j3_column_3"
+    },
+    {
+      "name": "+t3",
+      "role": "power_rail_positive",
+      "x": -71.12,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t3",
+      "role": "power_rail_negative",
+      "x": -71.12,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b3",
+      "role": "power_rail_negative",
+      "x": -71.12,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b3",
+      "role": "power_rail_positive",
+      "x": -71.12,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a4",
+      "role": "terminal_strip_a",
+      "x": -68.58,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a4_column_4"
+    },
+    {
+      "name": "b4",
+      "role": "terminal_strip_b",
+      "x": -68.58,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b4_column_4"
+    },
+    {
+      "name": "c4",
+      "role": "terminal_strip_c",
+      "x": -68.58,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c4_column_4"
+    },
+    {
+      "name": "d4",
+      "role": "terminal_strip_d",
+      "x": -68.58,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d4_column_4"
+    },
+    {
+      "name": "e4",
+      "role": "terminal_strip_e",
+      "x": -68.58,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e4_column_4"
+    },
+    {
+      "name": "f4",
+      "role": "terminal_strip_f",
+      "x": -68.58,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f4_column_4"
+    },
+    {
+      "name": "g4",
+      "role": "terminal_strip_g",
+      "x": -68.58,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g4_column_4"
+    },
+    {
+      "name": "h4",
+      "role": "terminal_strip_h",
+      "x": -68.58,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h4_column_4"
+    },
+    {
+      "name": "i4",
+      "role": "terminal_strip_i",
+      "x": -68.58,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i4_column_4"
+    },
+    {
+      "name": "j4",
+      "role": "terminal_strip_j",
+      "x": -68.58,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j4_column_4"
+    },
+    {
+      "name": "+t4",
+      "role": "power_rail_positive",
+      "x": -68.58,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t4",
+      "role": "power_rail_negative",
+      "x": -68.58,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b4",
+      "role": "power_rail_negative",
+      "x": -68.58,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b4",
+      "role": "power_rail_positive",
+      "x": -68.58,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a5",
+      "role": "terminal_strip_a",
+      "x": -66.04,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a5_column_5"
+    },
+    {
+      "name": "b5",
+      "role": "terminal_strip_b",
+      "x": -66.04,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b5_column_5"
+    },
+    {
+      "name": "c5",
+      "role": "terminal_strip_c",
+      "x": -66.04,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c5_column_5"
+    },
+    {
+      "name": "d5",
+      "role": "terminal_strip_d",
+      "x": -66.04,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d5_column_5"
+    },
+    {
+      "name": "e5",
+      "role": "terminal_strip_e",
+      "x": -66.04,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e5_column_5"
+    },
+    {
+      "name": "f5",
+      "role": "terminal_strip_f",
+      "x": -66.04,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f5_column_5"
+    },
+    {
+      "name": "g5",
+      "role": "terminal_strip_g",
+      "x": -66.04,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g5_column_5"
+    },
+    {
+      "name": "h5",
+      "role": "terminal_strip_h",
+      "x": -66.04,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h5_column_5"
+    },
+    {
+      "name": "i5",
+      "role": "terminal_strip_i",
+      "x": -66.04,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i5_column_5"
+    },
+    {
+      "name": "j5",
+      "role": "terminal_strip_j",
+      "x": -66.04,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j5_column_5"
+    },
+    {
+      "name": "+t5",
+      "role": "power_rail_positive",
+      "x": -66.04,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t5",
+      "role": "power_rail_negative",
+      "x": -66.04,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b5",
+      "role": "power_rail_negative",
+      "x": -66.04,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b5",
+      "role": "power_rail_positive",
+      "x": -66.04,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a6",
+      "role": "terminal_strip_a",
+      "x": -63.5,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a6_column_6"
+    },
+    {
+      "name": "b6",
+      "role": "terminal_strip_b",
+      "x": -63.5,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b6_column_6"
+    },
+    {
+      "name": "c6",
+      "role": "terminal_strip_c",
+      "x": -63.5,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c6_column_6"
+    },
+    {
+      "name": "d6",
+      "role": "terminal_strip_d",
+      "x": -63.5,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d6_column_6"
+    },
+    {
+      "name": "e6",
+      "role": "terminal_strip_e",
+      "x": -63.5,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e6_column_6"
+    },
+    {
+      "name": "f6",
+      "role": "terminal_strip_f",
+      "x": -63.5,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f6_column_6"
+    },
+    {
+      "name": "g6",
+      "role": "terminal_strip_g",
+      "x": -63.5,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g6_column_6"
+    },
+    {
+      "name": "h6",
+      "role": "terminal_strip_h",
+      "x": -63.5,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h6_column_6"
+    },
+    {
+      "name": "i6",
+      "role": "terminal_strip_i",
+      "x": -63.5,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i6_column_6"
+    },
+    {
+      "name": "j6",
+      "role": "terminal_strip_j",
+      "x": -63.5,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j6_column_6"
+    },
+    {
+      "name": "+t6",
+      "role": "power_rail_positive",
+      "x": -63.5,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t6",
+      "role": "power_rail_negative",
+      "x": -63.5,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b6",
+      "role": "power_rail_negative",
+      "x": -63.5,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b6",
+      "role": "power_rail_positive",
+      "x": -63.5,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a7",
+      "role": "terminal_strip_a",
+      "x": -60.96,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a7_column_7"
+    },
+    {
+      "name": "b7",
+      "role": "terminal_strip_b",
+      "x": -60.96,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b7_column_7"
+    },
+    {
+      "name": "c7",
+      "role": "terminal_strip_c",
+      "x": -60.96,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c7_column_7"
+    },
+    {
+      "name": "d7",
+      "role": "terminal_strip_d",
+      "x": -60.96,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d7_column_7"
+    },
+    {
+      "name": "e7",
+      "role": "terminal_strip_e",
+      "x": -60.96,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e7_column_7"
+    },
+    {
+      "name": "f7",
+      "role": "terminal_strip_f",
+      "x": -60.96,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f7_column_7"
+    },
+    {
+      "name": "g7",
+      "role": "terminal_strip_g",
+      "x": -60.96,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g7_column_7"
+    },
+    {
+      "name": "h7",
+      "role": "terminal_strip_h",
+      "x": -60.96,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h7_column_7"
+    },
+    {
+      "name": "i7",
+      "role": "terminal_strip_i",
+      "x": -60.96,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i7_column_7"
+    },
+    {
+      "name": "j7",
+      "role": "terminal_strip_j",
+      "x": -60.96,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j7_column_7"
+    },
+    {
+      "name": "+t7",
+      "role": "power_rail_positive",
+      "x": -60.96,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t7",
+      "role": "power_rail_negative",
+      "x": -60.96,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b7",
+      "role": "power_rail_negative",
+      "x": -60.96,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b7",
+      "role": "power_rail_positive",
+      "x": -60.96,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a8",
+      "role": "terminal_strip_a",
+      "x": -58.42,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a8_column_8"
+    },
+    {
+      "name": "b8",
+      "role": "terminal_strip_b",
+      "x": -58.42,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b8_column_8"
+    },
+    {
+      "name": "c8",
+      "role": "terminal_strip_c",
+      "x": -58.42,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c8_column_8"
+    },
+    {
+      "name": "d8",
+      "role": "terminal_strip_d",
+      "x": -58.42,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d8_column_8"
+    },
+    {
+      "name": "e8",
+      "role": "terminal_strip_e",
+      "x": -58.42,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e8_column_8"
+    },
+    {
+      "name": "f8",
+      "role": "terminal_strip_f",
+      "x": -58.42,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f8_column_8"
+    },
+    {
+      "name": "g8",
+      "role": "terminal_strip_g",
+      "x": -58.42,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g8_column_8"
+    },
+    {
+      "name": "h8",
+      "role": "terminal_strip_h",
+      "x": -58.42,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h8_column_8"
+    },
+    {
+      "name": "i8",
+      "role": "terminal_strip_i",
+      "x": -58.42,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i8_column_8"
+    },
+    {
+      "name": "j8",
+      "role": "terminal_strip_j",
+      "x": -58.42,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j8_column_8"
+    },
+    {
+      "name": "+t8",
+      "role": "power_rail_positive",
+      "x": -58.42,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t8",
+      "role": "power_rail_negative",
+      "x": -58.42,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b8",
+      "role": "power_rail_negative",
+      "x": -58.42,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b8",
+      "role": "power_rail_positive",
+      "x": -58.42,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a9",
+      "role": "terminal_strip_a",
+      "x": -55.88,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a9_column_9"
+    },
+    {
+      "name": "b9",
+      "role": "terminal_strip_b",
+      "x": -55.88,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b9_column_9"
+    },
+    {
+      "name": "c9",
+      "role": "terminal_strip_c",
+      "x": -55.88,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c9_column_9"
+    },
+    {
+      "name": "d9",
+      "role": "terminal_strip_d",
+      "x": -55.88,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d9_column_9"
+    },
+    {
+      "name": "e9",
+      "role": "terminal_strip_e",
+      "x": -55.88,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e9_column_9"
+    },
+    {
+      "name": "f9",
+      "role": "terminal_strip_f",
+      "x": -55.88,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f9_column_9"
+    },
+    {
+      "name": "g9",
+      "role": "terminal_strip_g",
+      "x": -55.88,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g9_column_9"
+    },
+    {
+      "name": "h9",
+      "role": "terminal_strip_h",
+      "x": -55.88,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h9_column_9"
+    },
+    {
+      "name": "i9",
+      "role": "terminal_strip_i",
+      "x": -55.88,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i9_column_9"
+    },
+    {
+      "name": "j9",
+      "role": "terminal_strip_j",
+      "x": -55.88,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j9_column_9"
+    },
+    {
+      "name": "+t9",
+      "role": "power_rail_positive",
+      "x": -55.88,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t9",
+      "role": "power_rail_negative",
+      "x": -55.88,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b9",
+      "role": "power_rail_negative",
+      "x": -55.88,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b9",
+      "role": "power_rail_positive",
+      "x": -55.88,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a10",
+      "role": "terminal_strip_a",
+      "x": -53.34,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a10_column_10"
+    },
+    {
+      "name": "b10",
+      "role": "terminal_strip_b",
+      "x": -53.34,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b10_column_10"
+    },
+    {
+      "name": "c10",
+      "role": "terminal_strip_c",
+      "x": -53.34,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c10_column_10"
+    },
+    {
+      "name": "d10",
+      "role": "terminal_strip_d",
+      "x": -53.34,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d10_column_10"
+    },
+    {
+      "name": "e10",
+      "role": "terminal_strip_e",
+      "x": -53.34,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e10_column_10"
+    },
+    {
+      "name": "f10",
+      "role": "terminal_strip_f",
+      "x": -53.34,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f10_column_10"
+    },
+    {
+      "name": "g10",
+      "role": "terminal_strip_g",
+      "x": -53.34,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g10_column_10"
+    },
+    {
+      "name": "h10",
+      "role": "terminal_strip_h",
+      "x": -53.34,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h10_column_10"
+    },
+    {
+      "name": "i10",
+      "role": "terminal_strip_i",
+      "x": -53.34,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i10_column_10"
+    },
+    {
+      "name": "j10",
+      "role": "terminal_strip_j",
+      "x": -53.34,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j10_column_10"
+    },
+    {
+      "name": "+t10",
+      "role": "power_rail_positive",
+      "x": -53.34,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t10",
+      "role": "power_rail_negative",
+      "x": -53.34,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b10",
+      "role": "power_rail_negative",
+      "x": -53.34,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b10",
+      "role": "power_rail_positive",
+      "x": -53.34,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a11",
+      "role": "terminal_strip_a",
+      "x": -50.8,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a11_column_11"
+    },
+    {
+      "name": "b11",
+      "role": "terminal_strip_b",
+      "x": -50.8,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b11_column_11"
+    },
+    {
+      "name": "c11",
+      "role": "terminal_strip_c",
+      "x": -50.8,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c11_column_11"
+    },
+    {
+      "name": "d11",
+      "role": "terminal_strip_d",
+      "x": -50.8,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d11_column_11"
+    },
+    {
+      "name": "e11",
+      "role": "terminal_strip_e",
+      "x": -50.8,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e11_column_11"
+    },
+    {
+      "name": "f11",
+      "role": "terminal_strip_f",
+      "x": -50.8,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f11_column_11"
+    },
+    {
+      "name": "g11",
+      "role": "terminal_strip_g",
+      "x": -50.8,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g11_column_11"
+    },
+    {
+      "name": "h11",
+      "role": "terminal_strip_h",
+      "x": -50.8,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h11_column_11"
+    },
+    {
+      "name": "i11",
+      "role": "terminal_strip_i",
+      "x": -50.8,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i11_column_11"
+    },
+    {
+      "name": "j11",
+      "role": "terminal_strip_j",
+      "x": -50.8,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j11_column_11"
+    },
+    {
+      "name": "+t11",
+      "role": "power_rail_positive",
+      "x": -50.8,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t11",
+      "role": "power_rail_negative",
+      "x": -50.8,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b11",
+      "role": "power_rail_negative",
+      "x": -50.8,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b11",
+      "role": "power_rail_positive",
+      "x": -50.8,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a12",
+      "role": "terminal_strip_a",
+      "x": -48.26,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a12_column_12"
+    },
+    {
+      "name": "b12",
+      "role": "terminal_strip_b",
+      "x": -48.26,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b12_column_12"
+    },
+    {
+      "name": "c12",
+      "role": "terminal_strip_c",
+      "x": -48.26,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c12_column_12"
+    },
+    {
+      "name": "d12",
+      "role": "terminal_strip_d",
+      "x": -48.26,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d12_column_12"
+    },
+    {
+      "name": "e12",
+      "role": "terminal_strip_e",
+      "x": -48.26,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e12_column_12"
+    },
+    {
+      "name": "f12",
+      "role": "terminal_strip_f",
+      "x": -48.26,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f12_column_12"
+    },
+    {
+      "name": "g12",
+      "role": "terminal_strip_g",
+      "x": -48.26,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g12_column_12"
+    },
+    {
+      "name": "h12",
+      "role": "terminal_strip_h",
+      "x": -48.26,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h12_column_12"
+    },
+    {
+      "name": "i12",
+      "role": "terminal_strip_i",
+      "x": -48.26,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i12_column_12"
+    },
+    {
+      "name": "j12",
+      "role": "terminal_strip_j",
+      "x": -48.26,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j12_column_12"
+    },
+    {
+      "name": "+t12",
+      "role": "power_rail_positive",
+      "x": -48.26,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t12",
+      "role": "power_rail_negative",
+      "x": -48.26,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b12",
+      "role": "power_rail_negative",
+      "x": -48.26,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b12",
+      "role": "power_rail_positive",
+      "x": -48.26,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a13",
+      "role": "terminal_strip_a",
+      "x": -45.72,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a13_column_13"
+    },
+    {
+      "name": "b13",
+      "role": "terminal_strip_b",
+      "x": -45.72,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b13_column_13"
+    },
+    {
+      "name": "c13",
+      "role": "terminal_strip_c",
+      "x": -45.72,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c13_column_13"
+    },
+    {
+      "name": "d13",
+      "role": "terminal_strip_d",
+      "x": -45.72,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d13_column_13"
+    },
+    {
+      "name": "e13",
+      "role": "terminal_strip_e",
+      "x": -45.72,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e13_column_13"
+    },
+    {
+      "name": "f13",
+      "role": "terminal_strip_f",
+      "x": -45.72,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f13_column_13"
+    },
+    {
+      "name": "g13",
+      "role": "terminal_strip_g",
+      "x": -45.72,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g13_column_13"
+    },
+    {
+      "name": "h13",
+      "role": "terminal_strip_h",
+      "x": -45.72,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h13_column_13"
+    },
+    {
+      "name": "i13",
+      "role": "terminal_strip_i",
+      "x": -45.72,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i13_column_13"
+    },
+    {
+      "name": "j13",
+      "role": "terminal_strip_j",
+      "x": -45.72,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j13_column_13"
+    },
+    {
+      "name": "+t13",
+      "role": "power_rail_positive",
+      "x": -45.72,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t13",
+      "role": "power_rail_negative",
+      "x": -45.72,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b13",
+      "role": "power_rail_negative",
+      "x": -45.72,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b13",
+      "role": "power_rail_positive",
+      "x": -45.72,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a14",
+      "role": "terminal_strip_a",
+      "x": -43.18,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a14_column_14"
+    },
+    {
+      "name": "b14",
+      "role": "terminal_strip_b",
+      "x": -43.18,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b14_column_14"
+    },
+    {
+      "name": "c14",
+      "role": "terminal_strip_c",
+      "x": -43.18,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c14_column_14"
+    },
+    {
+      "name": "d14",
+      "role": "terminal_strip_d",
+      "x": -43.18,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d14_column_14"
+    },
+    {
+      "name": "e14",
+      "role": "terminal_strip_e",
+      "x": -43.18,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e14_column_14"
+    },
+    {
+      "name": "f14",
+      "role": "terminal_strip_f",
+      "x": -43.18,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f14_column_14"
+    },
+    {
+      "name": "g14",
+      "role": "terminal_strip_g",
+      "x": -43.18,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g14_column_14"
+    },
+    {
+      "name": "h14",
+      "role": "terminal_strip_h",
+      "x": -43.18,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h14_column_14"
+    },
+    {
+      "name": "i14",
+      "role": "terminal_strip_i",
+      "x": -43.18,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i14_column_14"
+    },
+    {
+      "name": "j14",
+      "role": "terminal_strip_j",
+      "x": -43.18,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j14_column_14"
+    },
+    {
+      "name": "+t14",
+      "role": "power_rail_positive",
+      "x": -43.18,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t14",
+      "role": "power_rail_negative",
+      "x": -43.18,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b14",
+      "role": "power_rail_negative",
+      "x": -43.18,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b14",
+      "role": "power_rail_positive",
+      "x": -43.18,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a15",
+      "role": "terminal_strip_a",
+      "x": -40.64,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a15_column_15"
+    },
+    {
+      "name": "b15",
+      "role": "terminal_strip_b",
+      "x": -40.64,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b15_column_15"
+    },
+    {
+      "name": "c15",
+      "role": "terminal_strip_c",
+      "x": -40.64,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c15_column_15"
+    },
+    {
+      "name": "d15",
+      "role": "terminal_strip_d",
+      "x": -40.64,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d15_column_15"
+    },
+    {
+      "name": "e15",
+      "role": "terminal_strip_e",
+      "x": -40.64,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e15_column_15"
+    },
+    {
+      "name": "f15",
+      "role": "terminal_strip_f",
+      "x": -40.64,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f15_column_15"
+    },
+    {
+      "name": "g15",
+      "role": "terminal_strip_g",
+      "x": -40.64,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g15_column_15"
+    },
+    {
+      "name": "h15",
+      "role": "terminal_strip_h",
+      "x": -40.64,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h15_column_15"
+    },
+    {
+      "name": "i15",
+      "role": "terminal_strip_i",
+      "x": -40.64,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i15_column_15"
+    },
+    {
+      "name": "j15",
+      "role": "terminal_strip_j",
+      "x": -40.64,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j15_column_15"
+    },
+    {
+      "name": "+t15",
+      "role": "power_rail_positive",
+      "x": -40.64,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t15",
+      "role": "power_rail_negative",
+      "x": -40.64,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b15",
+      "role": "power_rail_negative",
+      "x": -40.64,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b15",
+      "role": "power_rail_positive",
+      "x": -40.64,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a16",
+      "role": "terminal_strip_a",
+      "x": -38.1,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a16_column_16"
+    },
+    {
+      "name": "b16",
+      "role": "terminal_strip_b",
+      "x": -38.1,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b16_column_16"
+    },
+    {
+      "name": "c16",
+      "role": "terminal_strip_c",
+      "x": -38.1,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c16_column_16"
+    },
+    {
+      "name": "d16",
+      "role": "terminal_strip_d",
+      "x": -38.1,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d16_column_16"
+    },
+    {
+      "name": "e16",
+      "role": "terminal_strip_e",
+      "x": -38.1,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e16_column_16"
+    },
+    {
+      "name": "f16",
+      "role": "terminal_strip_f",
+      "x": -38.1,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f16_column_16"
+    },
+    {
+      "name": "g16",
+      "role": "terminal_strip_g",
+      "x": -38.1,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g16_column_16"
+    },
+    {
+      "name": "h16",
+      "role": "terminal_strip_h",
+      "x": -38.1,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h16_column_16"
+    },
+    {
+      "name": "i16",
+      "role": "terminal_strip_i",
+      "x": -38.1,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i16_column_16"
+    },
+    {
+      "name": "j16",
+      "role": "terminal_strip_j",
+      "x": -38.1,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j16_column_16"
+    },
+    {
+      "name": "+t16",
+      "role": "power_rail_positive",
+      "x": -38.1,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t16",
+      "role": "power_rail_negative",
+      "x": -38.1,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b16",
+      "role": "power_rail_negative",
+      "x": -38.1,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b16",
+      "role": "power_rail_positive",
+      "x": -38.1,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a17",
+      "role": "terminal_strip_a",
+      "x": -35.56,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a17_column_17"
+    },
+    {
+      "name": "b17",
+      "role": "terminal_strip_b",
+      "x": -35.56,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b17_column_17"
+    },
+    {
+      "name": "c17",
+      "role": "terminal_strip_c",
+      "x": -35.56,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c17_column_17"
+    },
+    {
+      "name": "d17",
+      "role": "terminal_strip_d",
+      "x": -35.56,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d17_column_17"
+    },
+    {
+      "name": "e17",
+      "role": "terminal_strip_e",
+      "x": -35.56,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e17_column_17"
+    },
+    {
+      "name": "f17",
+      "role": "terminal_strip_f",
+      "x": -35.56,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f17_column_17"
+    },
+    {
+      "name": "g17",
+      "role": "terminal_strip_g",
+      "x": -35.56,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g17_column_17"
+    },
+    {
+      "name": "h17",
+      "role": "terminal_strip_h",
+      "x": -35.56,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h17_column_17"
+    },
+    {
+      "name": "i17",
+      "role": "terminal_strip_i",
+      "x": -35.56,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i17_column_17"
+    },
+    {
+      "name": "j17",
+      "role": "terminal_strip_j",
+      "x": -35.56,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j17_column_17"
+    },
+    {
+      "name": "+t17",
+      "role": "power_rail_positive",
+      "x": -35.56,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t17",
+      "role": "power_rail_negative",
+      "x": -35.56,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b17",
+      "role": "power_rail_negative",
+      "x": -35.56,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b17",
+      "role": "power_rail_positive",
+      "x": -35.56,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a18",
+      "role": "terminal_strip_a",
+      "x": -33.02,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a18_column_18"
+    },
+    {
+      "name": "b18",
+      "role": "terminal_strip_b",
+      "x": -33.02,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b18_column_18"
+    },
+    {
+      "name": "c18",
+      "role": "terminal_strip_c",
+      "x": -33.02,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c18_column_18"
+    },
+    {
+      "name": "d18",
+      "role": "terminal_strip_d",
+      "x": -33.02,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d18_column_18"
+    },
+    {
+      "name": "e18",
+      "role": "terminal_strip_e",
+      "x": -33.02,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e18_column_18"
+    },
+    {
+      "name": "f18",
+      "role": "terminal_strip_f",
+      "x": -33.02,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f18_column_18"
+    },
+    {
+      "name": "g18",
+      "role": "terminal_strip_g",
+      "x": -33.02,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g18_column_18"
+    },
+    {
+      "name": "h18",
+      "role": "terminal_strip_h",
+      "x": -33.02,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h18_column_18"
+    },
+    {
+      "name": "i18",
+      "role": "terminal_strip_i",
+      "x": -33.02,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i18_column_18"
+    },
+    {
+      "name": "j18",
+      "role": "terminal_strip_j",
+      "x": -33.02,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j18_column_18"
+    },
+    {
+      "name": "+t18",
+      "role": "power_rail_positive",
+      "x": -33.02,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t18",
+      "role": "power_rail_negative",
+      "x": -33.02,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b18",
+      "role": "power_rail_negative",
+      "x": -33.02,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b18",
+      "role": "power_rail_positive",
+      "x": -33.02,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a19",
+      "role": "terminal_strip_a",
+      "x": -30.48,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a19_column_19"
+    },
+    {
+      "name": "b19",
+      "role": "terminal_strip_b",
+      "x": -30.48,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b19_column_19"
+    },
+    {
+      "name": "c19",
+      "role": "terminal_strip_c",
+      "x": -30.48,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c19_column_19"
+    },
+    {
+      "name": "d19",
+      "role": "terminal_strip_d",
+      "x": -30.48,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d19_column_19"
+    },
+    {
+      "name": "e19",
+      "role": "terminal_strip_e",
+      "x": -30.48,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e19_column_19"
+    },
+    {
+      "name": "f19",
+      "role": "terminal_strip_f",
+      "x": -30.48,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f19_column_19"
+    },
+    {
+      "name": "g19",
+      "role": "terminal_strip_g",
+      "x": -30.48,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g19_column_19"
+    },
+    {
+      "name": "h19",
+      "role": "terminal_strip_h",
+      "x": -30.48,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h19_column_19"
+    },
+    {
+      "name": "i19",
+      "role": "terminal_strip_i",
+      "x": -30.48,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i19_column_19"
+    },
+    {
+      "name": "j19",
+      "role": "terminal_strip_j",
+      "x": -30.48,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j19_column_19"
+    },
+    {
+      "name": "+t19",
+      "role": "power_rail_positive",
+      "x": -30.48,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t19",
+      "role": "power_rail_negative",
+      "x": -30.48,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b19",
+      "role": "power_rail_negative",
+      "x": -30.48,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b19",
+      "role": "power_rail_positive",
+      "x": -30.48,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a20",
+      "role": "terminal_strip_a",
+      "x": -27.94,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a20_column_20"
+    },
+    {
+      "name": "b20",
+      "role": "terminal_strip_b",
+      "x": -27.94,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b20_column_20"
+    },
+    {
+      "name": "c20",
+      "role": "terminal_strip_c",
+      "x": -27.94,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c20_column_20"
+    },
+    {
+      "name": "d20",
+      "role": "terminal_strip_d",
+      "x": -27.94,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d20_column_20"
+    },
+    {
+      "name": "e20",
+      "role": "terminal_strip_e",
+      "x": -27.94,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e20_column_20"
+    },
+    {
+      "name": "f20",
+      "role": "terminal_strip_f",
+      "x": -27.94,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f20_column_20"
+    },
+    {
+      "name": "g20",
+      "role": "terminal_strip_g",
+      "x": -27.94,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g20_column_20"
+    },
+    {
+      "name": "h20",
+      "role": "terminal_strip_h",
+      "x": -27.94,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h20_column_20"
+    },
+    {
+      "name": "i20",
+      "role": "terminal_strip_i",
+      "x": -27.94,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i20_column_20"
+    },
+    {
+      "name": "j20",
+      "role": "terminal_strip_j",
+      "x": -27.94,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j20_column_20"
+    },
+    {
+      "name": "+t20",
+      "role": "power_rail_positive",
+      "x": -27.94,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t20",
+      "role": "power_rail_negative",
+      "x": -27.94,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b20",
+      "role": "power_rail_negative",
+      "x": -27.94,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b20",
+      "role": "power_rail_positive",
+      "x": -27.94,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a21",
+      "role": "terminal_strip_a",
+      "x": -25.4,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a21_column_21"
+    },
+    {
+      "name": "b21",
+      "role": "terminal_strip_b",
+      "x": -25.4,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b21_column_21"
+    },
+    {
+      "name": "c21",
+      "role": "terminal_strip_c",
+      "x": -25.4,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c21_column_21"
+    },
+    {
+      "name": "d21",
+      "role": "terminal_strip_d",
+      "x": -25.4,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d21_column_21"
+    },
+    {
+      "name": "e21",
+      "role": "terminal_strip_e",
+      "x": -25.4,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e21_column_21"
+    },
+    {
+      "name": "f21",
+      "role": "terminal_strip_f",
+      "x": -25.4,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f21_column_21"
+    },
+    {
+      "name": "g21",
+      "role": "terminal_strip_g",
+      "x": -25.4,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g21_column_21"
+    },
+    {
+      "name": "h21",
+      "role": "terminal_strip_h",
+      "x": -25.4,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h21_column_21"
+    },
+    {
+      "name": "i21",
+      "role": "terminal_strip_i",
+      "x": -25.4,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i21_column_21"
+    },
+    {
+      "name": "j21",
+      "role": "terminal_strip_j",
+      "x": -25.4,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j21_column_21"
+    },
+    {
+      "name": "+t21",
+      "role": "power_rail_positive",
+      "x": -25.4,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t21",
+      "role": "power_rail_negative",
+      "x": -25.4,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b21",
+      "role": "power_rail_negative",
+      "x": -25.4,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b21",
+      "role": "power_rail_positive",
+      "x": -25.4,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a22",
+      "role": "terminal_strip_a",
+      "x": -22.86,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a22_column_22"
+    },
+    {
+      "name": "b22",
+      "role": "terminal_strip_b",
+      "x": -22.86,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b22_column_22"
+    },
+    {
+      "name": "c22",
+      "role": "terminal_strip_c",
+      "x": -22.86,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c22_column_22"
+    },
+    {
+      "name": "d22",
+      "role": "terminal_strip_d",
+      "x": -22.86,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d22_column_22"
+    },
+    {
+      "name": "e22",
+      "role": "terminal_strip_e",
+      "x": -22.86,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e22_column_22"
+    },
+    {
+      "name": "f22",
+      "role": "terminal_strip_f",
+      "x": -22.86,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f22_column_22"
+    },
+    {
+      "name": "g22",
+      "role": "terminal_strip_g",
+      "x": -22.86,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g22_column_22"
+    },
+    {
+      "name": "h22",
+      "role": "terminal_strip_h",
+      "x": -22.86,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h22_column_22"
+    },
+    {
+      "name": "i22",
+      "role": "terminal_strip_i",
+      "x": -22.86,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i22_column_22"
+    },
+    {
+      "name": "j22",
+      "role": "terminal_strip_j",
+      "x": -22.86,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j22_column_22"
+    },
+    {
+      "name": "+t22",
+      "role": "power_rail_positive",
+      "x": -22.86,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t22",
+      "role": "power_rail_negative",
+      "x": -22.86,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b22",
+      "role": "power_rail_negative",
+      "x": -22.86,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b22",
+      "role": "power_rail_positive",
+      "x": -22.86,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a23",
+      "role": "terminal_strip_a",
+      "x": -20.32,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a23_column_23"
+    },
+    {
+      "name": "b23",
+      "role": "terminal_strip_b",
+      "x": -20.32,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b23_column_23"
+    },
+    {
+      "name": "c23",
+      "role": "terminal_strip_c",
+      "x": -20.32,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c23_column_23"
+    },
+    {
+      "name": "d23",
+      "role": "terminal_strip_d",
+      "x": -20.32,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d23_column_23"
+    },
+    {
+      "name": "e23",
+      "role": "terminal_strip_e",
+      "x": -20.32,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e23_column_23"
+    },
+    {
+      "name": "f23",
+      "role": "terminal_strip_f",
+      "x": -20.32,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f23_column_23"
+    },
+    {
+      "name": "g23",
+      "role": "terminal_strip_g",
+      "x": -20.32,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g23_column_23"
+    },
+    {
+      "name": "h23",
+      "role": "terminal_strip_h",
+      "x": -20.32,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h23_column_23"
+    },
+    {
+      "name": "i23",
+      "role": "terminal_strip_i",
+      "x": -20.32,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i23_column_23"
+    },
+    {
+      "name": "j23",
+      "role": "terminal_strip_j",
+      "x": -20.32,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j23_column_23"
+    },
+    {
+      "name": "+t23",
+      "role": "power_rail_positive",
+      "x": -20.32,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t23",
+      "role": "power_rail_negative",
+      "x": -20.32,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b23",
+      "role": "power_rail_negative",
+      "x": -20.32,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b23",
+      "role": "power_rail_positive",
+      "x": -20.32,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a24",
+      "role": "terminal_strip_a",
+      "x": -17.78,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a24_column_24"
+    },
+    {
+      "name": "b24",
+      "role": "terminal_strip_b",
+      "x": -17.78,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b24_column_24"
+    },
+    {
+      "name": "c24",
+      "role": "terminal_strip_c",
+      "x": -17.78,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c24_column_24"
+    },
+    {
+      "name": "d24",
+      "role": "terminal_strip_d",
+      "x": -17.78,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d24_column_24"
+    },
+    {
+      "name": "e24",
+      "role": "terminal_strip_e",
+      "x": -17.78,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e24_column_24"
+    },
+    {
+      "name": "f24",
+      "role": "terminal_strip_f",
+      "x": -17.78,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f24_column_24"
+    },
+    {
+      "name": "g24",
+      "role": "terminal_strip_g",
+      "x": -17.78,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g24_column_24"
+    },
+    {
+      "name": "h24",
+      "role": "terminal_strip_h",
+      "x": -17.78,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h24_column_24"
+    },
+    {
+      "name": "i24",
+      "role": "terminal_strip_i",
+      "x": -17.78,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i24_column_24"
+    },
+    {
+      "name": "j24",
+      "role": "terminal_strip_j",
+      "x": -17.78,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j24_column_24"
+    },
+    {
+      "name": "+t24",
+      "role": "power_rail_positive",
+      "x": -17.78,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t24",
+      "role": "power_rail_negative",
+      "x": -17.78,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b24",
+      "role": "power_rail_negative",
+      "x": -17.78,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b24",
+      "role": "power_rail_positive",
+      "x": -17.78,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a25",
+      "role": "terminal_strip_a",
+      "x": -15.24,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a25_column_25"
+    },
+    {
+      "name": "b25",
+      "role": "terminal_strip_b",
+      "x": -15.24,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b25_column_25"
+    },
+    {
+      "name": "c25",
+      "role": "terminal_strip_c",
+      "x": -15.24,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c25_column_25"
+    },
+    {
+      "name": "d25",
+      "role": "terminal_strip_d",
+      "x": -15.24,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d25_column_25"
+    },
+    {
+      "name": "e25",
+      "role": "terminal_strip_e",
+      "x": -15.24,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e25_column_25"
+    },
+    {
+      "name": "f25",
+      "role": "terminal_strip_f",
+      "x": -15.24,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f25_column_25"
+    },
+    {
+      "name": "g25",
+      "role": "terminal_strip_g",
+      "x": -15.24,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g25_column_25"
+    },
+    {
+      "name": "h25",
+      "role": "terminal_strip_h",
+      "x": -15.24,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h25_column_25"
+    },
+    {
+      "name": "i25",
+      "role": "terminal_strip_i",
+      "x": -15.24,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i25_column_25"
+    },
+    {
+      "name": "j25",
+      "role": "terminal_strip_j",
+      "x": -15.24,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j25_column_25"
+    },
+    {
+      "name": "+t25",
+      "role": "power_rail_positive",
+      "x": -15.24,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t25",
+      "role": "power_rail_negative",
+      "x": -15.24,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b25",
+      "role": "power_rail_negative",
+      "x": -15.24,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b25",
+      "role": "power_rail_positive",
+      "x": -15.24,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a26",
+      "role": "terminal_strip_a",
+      "x": -12.7,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a26_column_26"
+    },
+    {
+      "name": "b26",
+      "role": "terminal_strip_b",
+      "x": -12.7,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b26_column_26"
+    },
+    {
+      "name": "c26",
+      "role": "terminal_strip_c",
+      "x": -12.7,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c26_column_26"
+    },
+    {
+      "name": "d26",
+      "role": "terminal_strip_d",
+      "x": -12.7,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d26_column_26"
+    },
+    {
+      "name": "e26",
+      "role": "terminal_strip_e",
+      "x": -12.7,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e26_column_26"
+    },
+    {
+      "name": "f26",
+      "role": "terminal_strip_f",
+      "x": -12.7,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f26_column_26"
+    },
+    {
+      "name": "g26",
+      "role": "terminal_strip_g",
+      "x": -12.7,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g26_column_26"
+    },
+    {
+      "name": "h26",
+      "role": "terminal_strip_h",
+      "x": -12.7,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h26_column_26"
+    },
+    {
+      "name": "i26",
+      "role": "terminal_strip_i",
+      "x": -12.7,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i26_column_26"
+    },
+    {
+      "name": "j26",
+      "role": "terminal_strip_j",
+      "x": -12.7,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j26_column_26"
+    },
+    {
+      "name": "+t26",
+      "role": "power_rail_positive",
+      "x": -12.7,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t26",
+      "role": "power_rail_negative",
+      "x": -12.7,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b26",
+      "role": "power_rail_negative",
+      "x": -12.7,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b26",
+      "role": "power_rail_positive",
+      "x": -12.7,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a27",
+      "role": "terminal_strip_a",
+      "x": -10.16,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a27_column_27"
+    },
+    {
+      "name": "b27",
+      "role": "terminal_strip_b",
+      "x": -10.16,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b27_column_27"
+    },
+    {
+      "name": "c27",
+      "role": "terminal_strip_c",
+      "x": -10.16,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c27_column_27"
+    },
+    {
+      "name": "d27",
+      "role": "terminal_strip_d",
+      "x": -10.16,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d27_column_27"
+    },
+    {
+      "name": "e27",
+      "role": "terminal_strip_e",
+      "x": -10.16,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e27_column_27"
+    },
+    {
+      "name": "f27",
+      "role": "terminal_strip_f",
+      "x": -10.16,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f27_column_27"
+    },
+    {
+      "name": "g27",
+      "role": "terminal_strip_g",
+      "x": -10.16,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g27_column_27"
+    },
+    {
+      "name": "h27",
+      "role": "terminal_strip_h",
+      "x": -10.16,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h27_column_27"
+    },
+    {
+      "name": "i27",
+      "role": "terminal_strip_i",
+      "x": -10.16,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i27_column_27"
+    },
+    {
+      "name": "j27",
+      "role": "terminal_strip_j",
+      "x": -10.16,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j27_column_27"
+    },
+    {
+      "name": "+t27",
+      "role": "power_rail_positive",
+      "x": -10.16,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t27",
+      "role": "power_rail_negative",
+      "x": -10.16,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b27",
+      "role": "power_rail_negative",
+      "x": -10.16,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b27",
+      "role": "power_rail_positive",
+      "x": -10.16,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a28",
+      "role": "terminal_strip_a",
+      "x": -7.62,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a28_column_28"
+    },
+    {
+      "name": "b28",
+      "role": "terminal_strip_b",
+      "x": -7.62,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b28_column_28"
+    },
+    {
+      "name": "c28",
+      "role": "terminal_strip_c",
+      "x": -7.62,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c28_column_28"
+    },
+    {
+      "name": "d28",
+      "role": "terminal_strip_d",
+      "x": -7.62,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d28_column_28"
+    },
+    {
+      "name": "e28",
+      "role": "terminal_strip_e",
+      "x": -7.62,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e28_column_28"
+    },
+    {
+      "name": "f28",
+      "role": "terminal_strip_f",
+      "x": -7.62,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f28_column_28"
+    },
+    {
+      "name": "g28",
+      "role": "terminal_strip_g",
+      "x": -7.62,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g28_column_28"
+    },
+    {
+      "name": "h28",
+      "role": "terminal_strip_h",
+      "x": -7.62,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h28_column_28"
+    },
+    {
+      "name": "i28",
+      "role": "terminal_strip_i",
+      "x": -7.62,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i28_column_28"
+    },
+    {
+      "name": "j28",
+      "role": "terminal_strip_j",
+      "x": -7.62,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j28_column_28"
+    },
+    {
+      "name": "+t28",
+      "role": "power_rail_positive",
+      "x": -7.62,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t28",
+      "role": "power_rail_negative",
+      "x": -7.62,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b28",
+      "role": "power_rail_negative",
+      "x": -7.62,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b28",
+      "role": "power_rail_positive",
+      "x": -7.62,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a29",
+      "role": "terminal_strip_a",
+      "x": -5.08,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a29_column_29"
+    },
+    {
+      "name": "b29",
+      "role": "terminal_strip_b",
+      "x": -5.08,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b29_column_29"
+    },
+    {
+      "name": "c29",
+      "role": "terminal_strip_c",
+      "x": -5.08,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c29_column_29"
+    },
+    {
+      "name": "d29",
+      "role": "terminal_strip_d",
+      "x": -5.08,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d29_column_29"
+    },
+    {
+      "name": "e29",
+      "role": "terminal_strip_e",
+      "x": -5.08,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e29_column_29"
+    },
+    {
+      "name": "f29",
+      "role": "terminal_strip_f",
+      "x": -5.08,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f29_column_29"
+    },
+    {
+      "name": "g29",
+      "role": "terminal_strip_g",
+      "x": -5.08,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g29_column_29"
+    },
+    {
+      "name": "h29",
+      "role": "terminal_strip_h",
+      "x": -5.08,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h29_column_29"
+    },
+    {
+      "name": "i29",
+      "role": "terminal_strip_i",
+      "x": -5.08,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i29_column_29"
+    },
+    {
+      "name": "j29",
+      "role": "terminal_strip_j",
+      "x": -5.08,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j29_column_29"
+    },
+    {
+      "name": "+t29",
+      "role": "power_rail_positive",
+      "x": -5.08,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t29",
+      "role": "power_rail_negative",
+      "x": -5.08,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b29",
+      "role": "power_rail_negative",
+      "x": -5.08,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b29",
+      "role": "power_rail_positive",
+      "x": -5.08,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a30",
+      "role": "terminal_strip_a",
+      "x": -2.54,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a30_column_30"
+    },
+    {
+      "name": "b30",
+      "role": "terminal_strip_b",
+      "x": -2.54,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b30_column_30"
+    },
+    {
+      "name": "c30",
+      "role": "terminal_strip_c",
+      "x": -2.54,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c30_column_30"
+    },
+    {
+      "name": "d30",
+      "role": "terminal_strip_d",
+      "x": -2.54,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d30_column_30"
+    },
+    {
+      "name": "e30",
+      "role": "terminal_strip_e",
+      "x": -2.54,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e30_column_30"
+    },
+    {
+      "name": "f30",
+      "role": "terminal_strip_f",
+      "x": -2.54,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f30_column_30"
+    },
+    {
+      "name": "g30",
+      "role": "terminal_strip_g",
+      "x": -2.54,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g30_column_30"
+    },
+    {
+      "name": "h30",
+      "role": "terminal_strip_h",
+      "x": -2.54,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h30_column_30"
+    },
+    {
+      "name": "i30",
+      "role": "terminal_strip_i",
+      "x": -2.54,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i30_column_30"
+    },
+    {
+      "name": "j30",
+      "role": "terminal_strip_j",
+      "x": -2.54,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j30_column_30"
+    },
+    {
+      "name": "+t30",
+      "role": "power_rail_positive",
+      "x": -2.54,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t30",
+      "role": "power_rail_negative",
+      "x": -2.54,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b30",
+      "role": "power_rail_negative",
+      "x": -2.54,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b30",
+      "role": "power_rail_positive",
+      "x": -2.54,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a31",
+      "role": "terminal_strip_a",
+      "x": 0.0,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a31_column_31"
+    },
+    {
+      "name": "b31",
+      "role": "terminal_strip_b",
+      "x": 0.0,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b31_column_31"
+    },
+    {
+      "name": "c31",
+      "role": "terminal_strip_c",
+      "x": 0.0,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c31_column_31"
+    },
+    {
+      "name": "d31",
+      "role": "terminal_strip_d",
+      "x": 0.0,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d31_column_31"
+    },
+    {
+      "name": "e31",
+      "role": "terminal_strip_e",
+      "x": 0.0,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e31_column_31"
+    },
+    {
+      "name": "f31",
+      "role": "terminal_strip_f",
+      "x": 0.0,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f31_column_31"
+    },
+    {
+      "name": "g31",
+      "role": "terminal_strip_g",
+      "x": 0.0,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g31_column_31"
+    },
+    {
+      "name": "h31",
+      "role": "terminal_strip_h",
+      "x": 0.0,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h31_column_31"
+    },
+    {
+      "name": "i31",
+      "role": "terminal_strip_i",
+      "x": 0.0,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i31_column_31"
+    },
+    {
+      "name": "j31",
+      "role": "terminal_strip_j",
+      "x": 0.0,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j31_column_31"
+    },
+    {
+      "name": "+t31",
+      "role": "power_rail_positive",
+      "x": 0.0,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t31",
+      "role": "power_rail_negative",
+      "x": 0.0,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b31",
+      "role": "power_rail_negative",
+      "x": 0.0,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b31",
+      "role": "power_rail_positive",
+      "x": 0.0,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a32",
+      "role": "terminal_strip_a",
+      "x": 2.54,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a32_column_32"
+    },
+    {
+      "name": "b32",
+      "role": "terminal_strip_b",
+      "x": 2.54,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b32_column_32"
+    },
+    {
+      "name": "c32",
+      "role": "terminal_strip_c",
+      "x": 2.54,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c32_column_32"
+    },
+    {
+      "name": "d32",
+      "role": "terminal_strip_d",
+      "x": 2.54,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d32_column_32"
+    },
+    {
+      "name": "e32",
+      "role": "terminal_strip_e",
+      "x": 2.54,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e32_column_32"
+    },
+    {
+      "name": "f32",
+      "role": "terminal_strip_f",
+      "x": 2.54,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f32_column_32"
+    },
+    {
+      "name": "g32",
+      "role": "terminal_strip_g",
+      "x": 2.54,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g32_column_32"
+    },
+    {
+      "name": "h32",
+      "role": "terminal_strip_h",
+      "x": 2.54,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h32_column_32"
+    },
+    {
+      "name": "i32",
+      "role": "terminal_strip_i",
+      "x": 2.54,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i32_column_32"
+    },
+    {
+      "name": "j32",
+      "role": "terminal_strip_j",
+      "x": 2.54,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j32_column_32"
+    },
+    {
+      "name": "+t32",
+      "role": "power_rail_positive",
+      "x": 2.54,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t32",
+      "role": "power_rail_negative",
+      "x": 2.54,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b32",
+      "role": "power_rail_negative",
+      "x": 2.54,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b32",
+      "role": "power_rail_positive",
+      "x": 2.54,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a33",
+      "role": "terminal_strip_a",
+      "x": 5.08,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a33_column_33"
+    },
+    {
+      "name": "b33",
+      "role": "terminal_strip_b",
+      "x": 5.08,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b33_column_33"
+    },
+    {
+      "name": "c33",
+      "role": "terminal_strip_c",
+      "x": 5.08,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c33_column_33"
+    },
+    {
+      "name": "d33",
+      "role": "terminal_strip_d",
+      "x": 5.08,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d33_column_33"
+    },
+    {
+      "name": "e33",
+      "role": "terminal_strip_e",
+      "x": 5.08,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e33_column_33"
+    },
+    {
+      "name": "f33",
+      "role": "terminal_strip_f",
+      "x": 5.08,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f33_column_33"
+    },
+    {
+      "name": "g33",
+      "role": "terminal_strip_g",
+      "x": 5.08,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g33_column_33"
+    },
+    {
+      "name": "h33",
+      "role": "terminal_strip_h",
+      "x": 5.08,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h33_column_33"
+    },
+    {
+      "name": "i33",
+      "role": "terminal_strip_i",
+      "x": 5.08,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i33_column_33"
+    },
+    {
+      "name": "j33",
+      "role": "terminal_strip_j",
+      "x": 5.08,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j33_column_33"
+    },
+    {
+      "name": "+t33",
+      "role": "power_rail_positive",
+      "x": 5.08,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t33",
+      "role": "power_rail_negative",
+      "x": 5.08,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b33",
+      "role": "power_rail_negative",
+      "x": 5.08,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b33",
+      "role": "power_rail_positive",
+      "x": 5.08,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a34",
+      "role": "terminal_strip_a",
+      "x": 7.62,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a34_column_34"
+    },
+    {
+      "name": "b34",
+      "role": "terminal_strip_b",
+      "x": 7.62,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b34_column_34"
+    },
+    {
+      "name": "c34",
+      "role": "terminal_strip_c",
+      "x": 7.62,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c34_column_34"
+    },
+    {
+      "name": "d34",
+      "role": "terminal_strip_d",
+      "x": 7.62,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d34_column_34"
+    },
+    {
+      "name": "e34",
+      "role": "terminal_strip_e",
+      "x": 7.62,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e34_column_34"
+    },
+    {
+      "name": "f34",
+      "role": "terminal_strip_f",
+      "x": 7.62,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f34_column_34"
+    },
+    {
+      "name": "g34",
+      "role": "terminal_strip_g",
+      "x": 7.62,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g34_column_34"
+    },
+    {
+      "name": "h34",
+      "role": "terminal_strip_h",
+      "x": 7.62,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h34_column_34"
+    },
+    {
+      "name": "i34",
+      "role": "terminal_strip_i",
+      "x": 7.62,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i34_column_34"
+    },
+    {
+      "name": "j34",
+      "role": "terminal_strip_j",
+      "x": 7.62,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j34_column_34"
+    },
+    {
+      "name": "+t34",
+      "role": "power_rail_positive",
+      "x": 7.62,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t34",
+      "role": "power_rail_negative",
+      "x": 7.62,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b34",
+      "role": "power_rail_negative",
+      "x": 7.62,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b34",
+      "role": "power_rail_positive",
+      "x": 7.62,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a35",
+      "role": "terminal_strip_a",
+      "x": 10.16,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a35_column_35"
+    },
+    {
+      "name": "b35",
+      "role": "terminal_strip_b",
+      "x": 10.16,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b35_column_35"
+    },
+    {
+      "name": "c35",
+      "role": "terminal_strip_c",
+      "x": 10.16,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c35_column_35"
+    },
+    {
+      "name": "d35",
+      "role": "terminal_strip_d",
+      "x": 10.16,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d35_column_35"
+    },
+    {
+      "name": "e35",
+      "role": "terminal_strip_e",
+      "x": 10.16,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e35_column_35"
+    },
+    {
+      "name": "f35",
+      "role": "terminal_strip_f",
+      "x": 10.16,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f35_column_35"
+    },
+    {
+      "name": "g35",
+      "role": "terminal_strip_g",
+      "x": 10.16,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g35_column_35"
+    },
+    {
+      "name": "h35",
+      "role": "terminal_strip_h",
+      "x": 10.16,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h35_column_35"
+    },
+    {
+      "name": "i35",
+      "role": "terminal_strip_i",
+      "x": 10.16,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i35_column_35"
+    },
+    {
+      "name": "j35",
+      "role": "terminal_strip_j",
+      "x": 10.16,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j35_column_35"
+    },
+    {
+      "name": "+t35",
+      "role": "power_rail_positive",
+      "x": 10.16,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t35",
+      "role": "power_rail_negative",
+      "x": 10.16,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b35",
+      "role": "power_rail_negative",
+      "x": 10.16,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b35",
+      "role": "power_rail_positive",
+      "x": 10.16,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a36",
+      "role": "terminal_strip_a",
+      "x": 12.7,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a36_column_36"
+    },
+    {
+      "name": "b36",
+      "role": "terminal_strip_b",
+      "x": 12.7,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b36_column_36"
+    },
+    {
+      "name": "c36",
+      "role": "terminal_strip_c",
+      "x": 12.7,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c36_column_36"
+    },
+    {
+      "name": "d36",
+      "role": "terminal_strip_d",
+      "x": 12.7,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d36_column_36"
+    },
+    {
+      "name": "e36",
+      "role": "terminal_strip_e",
+      "x": 12.7,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e36_column_36"
+    },
+    {
+      "name": "f36",
+      "role": "terminal_strip_f",
+      "x": 12.7,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f36_column_36"
+    },
+    {
+      "name": "g36",
+      "role": "terminal_strip_g",
+      "x": 12.7,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g36_column_36"
+    },
+    {
+      "name": "h36",
+      "role": "terminal_strip_h",
+      "x": 12.7,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h36_column_36"
+    },
+    {
+      "name": "i36",
+      "role": "terminal_strip_i",
+      "x": 12.7,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i36_column_36"
+    },
+    {
+      "name": "j36",
+      "role": "terminal_strip_j",
+      "x": 12.7,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j36_column_36"
+    },
+    {
+      "name": "+t36",
+      "role": "power_rail_positive",
+      "x": 12.7,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t36",
+      "role": "power_rail_negative",
+      "x": 12.7,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b36",
+      "role": "power_rail_negative",
+      "x": 12.7,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b36",
+      "role": "power_rail_positive",
+      "x": 12.7,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a37",
+      "role": "terminal_strip_a",
+      "x": 15.24,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a37_column_37"
+    },
+    {
+      "name": "b37",
+      "role": "terminal_strip_b",
+      "x": 15.24,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b37_column_37"
+    },
+    {
+      "name": "c37",
+      "role": "terminal_strip_c",
+      "x": 15.24,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c37_column_37"
+    },
+    {
+      "name": "d37",
+      "role": "terminal_strip_d",
+      "x": 15.24,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d37_column_37"
+    },
+    {
+      "name": "e37",
+      "role": "terminal_strip_e",
+      "x": 15.24,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e37_column_37"
+    },
+    {
+      "name": "f37",
+      "role": "terminal_strip_f",
+      "x": 15.24,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f37_column_37"
+    },
+    {
+      "name": "g37",
+      "role": "terminal_strip_g",
+      "x": 15.24,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g37_column_37"
+    },
+    {
+      "name": "h37",
+      "role": "terminal_strip_h",
+      "x": 15.24,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h37_column_37"
+    },
+    {
+      "name": "i37",
+      "role": "terminal_strip_i",
+      "x": 15.24,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i37_column_37"
+    },
+    {
+      "name": "j37",
+      "role": "terminal_strip_j",
+      "x": 15.24,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j37_column_37"
+    },
+    {
+      "name": "+t37",
+      "role": "power_rail_positive",
+      "x": 15.24,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t37",
+      "role": "power_rail_negative",
+      "x": 15.24,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b37",
+      "role": "power_rail_negative",
+      "x": 15.24,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b37",
+      "role": "power_rail_positive",
+      "x": 15.24,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a38",
+      "role": "terminal_strip_a",
+      "x": 17.78,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a38_column_38"
+    },
+    {
+      "name": "b38",
+      "role": "terminal_strip_b",
+      "x": 17.78,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b38_column_38"
+    },
+    {
+      "name": "c38",
+      "role": "terminal_strip_c",
+      "x": 17.78,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c38_column_38"
+    },
+    {
+      "name": "d38",
+      "role": "terminal_strip_d",
+      "x": 17.78,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d38_column_38"
+    },
+    {
+      "name": "e38",
+      "role": "terminal_strip_e",
+      "x": 17.78,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e38_column_38"
+    },
+    {
+      "name": "f38",
+      "role": "terminal_strip_f",
+      "x": 17.78,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f38_column_38"
+    },
+    {
+      "name": "g38",
+      "role": "terminal_strip_g",
+      "x": 17.78,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g38_column_38"
+    },
+    {
+      "name": "h38",
+      "role": "terminal_strip_h",
+      "x": 17.78,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h38_column_38"
+    },
+    {
+      "name": "i38",
+      "role": "terminal_strip_i",
+      "x": 17.78,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i38_column_38"
+    },
+    {
+      "name": "j38",
+      "role": "terminal_strip_j",
+      "x": 17.78,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j38_column_38"
+    },
+    {
+      "name": "+t38",
+      "role": "power_rail_positive",
+      "x": 17.78,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t38",
+      "role": "power_rail_negative",
+      "x": 17.78,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b38",
+      "role": "power_rail_negative",
+      "x": 17.78,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b38",
+      "role": "power_rail_positive",
+      "x": 17.78,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a39",
+      "role": "terminal_strip_a",
+      "x": 20.32,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a39_column_39"
+    },
+    {
+      "name": "b39",
+      "role": "terminal_strip_b",
+      "x": 20.32,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b39_column_39"
+    },
+    {
+      "name": "c39",
+      "role": "terminal_strip_c",
+      "x": 20.32,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c39_column_39"
+    },
+    {
+      "name": "d39",
+      "role": "terminal_strip_d",
+      "x": 20.32,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d39_column_39"
+    },
+    {
+      "name": "e39",
+      "role": "terminal_strip_e",
+      "x": 20.32,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e39_column_39"
+    },
+    {
+      "name": "f39",
+      "role": "terminal_strip_f",
+      "x": 20.32,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f39_column_39"
+    },
+    {
+      "name": "g39",
+      "role": "terminal_strip_g",
+      "x": 20.32,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g39_column_39"
+    },
+    {
+      "name": "h39",
+      "role": "terminal_strip_h",
+      "x": 20.32,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h39_column_39"
+    },
+    {
+      "name": "i39",
+      "role": "terminal_strip_i",
+      "x": 20.32,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i39_column_39"
+    },
+    {
+      "name": "j39",
+      "role": "terminal_strip_j",
+      "x": 20.32,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j39_column_39"
+    },
+    {
+      "name": "+t39",
+      "role": "power_rail_positive",
+      "x": 20.32,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t39",
+      "role": "power_rail_negative",
+      "x": 20.32,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b39",
+      "role": "power_rail_negative",
+      "x": 20.32,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b39",
+      "role": "power_rail_positive",
+      "x": 20.32,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a40",
+      "role": "terminal_strip_a",
+      "x": 22.86,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a40_column_40"
+    },
+    {
+      "name": "b40",
+      "role": "terminal_strip_b",
+      "x": 22.86,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b40_column_40"
+    },
+    {
+      "name": "c40",
+      "role": "terminal_strip_c",
+      "x": 22.86,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c40_column_40"
+    },
+    {
+      "name": "d40",
+      "role": "terminal_strip_d",
+      "x": 22.86,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d40_column_40"
+    },
+    {
+      "name": "e40",
+      "role": "terminal_strip_e",
+      "x": 22.86,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e40_column_40"
+    },
+    {
+      "name": "f40",
+      "role": "terminal_strip_f",
+      "x": 22.86,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f40_column_40"
+    },
+    {
+      "name": "g40",
+      "role": "terminal_strip_g",
+      "x": 22.86,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g40_column_40"
+    },
+    {
+      "name": "h40",
+      "role": "terminal_strip_h",
+      "x": 22.86,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h40_column_40"
+    },
+    {
+      "name": "i40",
+      "role": "terminal_strip_i",
+      "x": 22.86,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i40_column_40"
+    },
+    {
+      "name": "j40",
+      "role": "terminal_strip_j",
+      "x": 22.86,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j40_column_40"
+    },
+    {
+      "name": "+t40",
+      "role": "power_rail_positive",
+      "x": 22.86,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t40",
+      "role": "power_rail_negative",
+      "x": 22.86,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b40",
+      "role": "power_rail_negative",
+      "x": 22.86,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b40",
+      "role": "power_rail_positive",
+      "x": 22.86,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a41",
+      "role": "terminal_strip_a",
+      "x": 25.4,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a41_column_41"
+    },
+    {
+      "name": "b41",
+      "role": "terminal_strip_b",
+      "x": 25.4,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b41_column_41"
+    },
+    {
+      "name": "c41",
+      "role": "terminal_strip_c",
+      "x": 25.4,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c41_column_41"
+    },
+    {
+      "name": "d41",
+      "role": "terminal_strip_d",
+      "x": 25.4,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d41_column_41"
+    },
+    {
+      "name": "e41",
+      "role": "terminal_strip_e",
+      "x": 25.4,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e41_column_41"
+    },
+    {
+      "name": "f41",
+      "role": "terminal_strip_f",
+      "x": 25.4,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f41_column_41"
+    },
+    {
+      "name": "g41",
+      "role": "terminal_strip_g",
+      "x": 25.4,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g41_column_41"
+    },
+    {
+      "name": "h41",
+      "role": "terminal_strip_h",
+      "x": 25.4,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h41_column_41"
+    },
+    {
+      "name": "i41",
+      "role": "terminal_strip_i",
+      "x": 25.4,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i41_column_41"
+    },
+    {
+      "name": "j41",
+      "role": "terminal_strip_j",
+      "x": 25.4,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j41_column_41"
+    },
+    {
+      "name": "+t41",
+      "role": "power_rail_positive",
+      "x": 25.4,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t41",
+      "role": "power_rail_negative",
+      "x": 25.4,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b41",
+      "role": "power_rail_negative",
+      "x": 25.4,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b41",
+      "role": "power_rail_positive",
+      "x": 25.4,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a42",
+      "role": "terminal_strip_a",
+      "x": 27.94,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a42_column_42"
+    },
+    {
+      "name": "b42",
+      "role": "terminal_strip_b",
+      "x": 27.94,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b42_column_42"
+    },
+    {
+      "name": "c42",
+      "role": "terminal_strip_c",
+      "x": 27.94,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c42_column_42"
+    },
+    {
+      "name": "d42",
+      "role": "terminal_strip_d",
+      "x": 27.94,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d42_column_42"
+    },
+    {
+      "name": "e42",
+      "role": "terminal_strip_e",
+      "x": 27.94,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e42_column_42"
+    },
+    {
+      "name": "f42",
+      "role": "terminal_strip_f",
+      "x": 27.94,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f42_column_42"
+    },
+    {
+      "name": "g42",
+      "role": "terminal_strip_g",
+      "x": 27.94,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g42_column_42"
+    },
+    {
+      "name": "h42",
+      "role": "terminal_strip_h",
+      "x": 27.94,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h42_column_42"
+    },
+    {
+      "name": "i42",
+      "role": "terminal_strip_i",
+      "x": 27.94,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i42_column_42"
+    },
+    {
+      "name": "j42",
+      "role": "terminal_strip_j",
+      "x": 27.94,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j42_column_42"
+    },
+    {
+      "name": "+t42",
+      "role": "power_rail_positive",
+      "x": 27.94,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t42",
+      "role": "power_rail_negative",
+      "x": 27.94,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b42",
+      "role": "power_rail_negative",
+      "x": 27.94,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b42",
+      "role": "power_rail_positive",
+      "x": 27.94,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a43",
+      "role": "terminal_strip_a",
+      "x": 30.48,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a43_column_43"
+    },
+    {
+      "name": "b43",
+      "role": "terminal_strip_b",
+      "x": 30.48,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b43_column_43"
+    },
+    {
+      "name": "c43",
+      "role": "terminal_strip_c",
+      "x": 30.48,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c43_column_43"
+    },
+    {
+      "name": "d43",
+      "role": "terminal_strip_d",
+      "x": 30.48,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d43_column_43"
+    },
+    {
+      "name": "e43",
+      "role": "terminal_strip_e",
+      "x": 30.48,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e43_column_43"
+    },
+    {
+      "name": "f43",
+      "role": "terminal_strip_f",
+      "x": 30.48,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f43_column_43"
+    },
+    {
+      "name": "g43",
+      "role": "terminal_strip_g",
+      "x": 30.48,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g43_column_43"
+    },
+    {
+      "name": "h43",
+      "role": "terminal_strip_h",
+      "x": 30.48,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h43_column_43"
+    },
+    {
+      "name": "i43",
+      "role": "terminal_strip_i",
+      "x": 30.48,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i43_column_43"
+    },
+    {
+      "name": "j43",
+      "role": "terminal_strip_j",
+      "x": 30.48,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j43_column_43"
+    },
+    {
+      "name": "+t43",
+      "role": "power_rail_positive",
+      "x": 30.48,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t43",
+      "role": "power_rail_negative",
+      "x": 30.48,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b43",
+      "role": "power_rail_negative",
+      "x": 30.48,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b43",
+      "role": "power_rail_positive",
+      "x": 30.48,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a44",
+      "role": "terminal_strip_a",
+      "x": 33.02,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a44_column_44"
+    },
+    {
+      "name": "b44",
+      "role": "terminal_strip_b",
+      "x": 33.02,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b44_column_44"
+    },
+    {
+      "name": "c44",
+      "role": "terminal_strip_c",
+      "x": 33.02,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c44_column_44"
+    },
+    {
+      "name": "d44",
+      "role": "terminal_strip_d",
+      "x": 33.02,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d44_column_44"
+    },
+    {
+      "name": "e44",
+      "role": "terminal_strip_e",
+      "x": 33.02,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e44_column_44"
+    },
+    {
+      "name": "f44",
+      "role": "terminal_strip_f",
+      "x": 33.02,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f44_column_44"
+    },
+    {
+      "name": "g44",
+      "role": "terminal_strip_g",
+      "x": 33.02,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g44_column_44"
+    },
+    {
+      "name": "h44",
+      "role": "terminal_strip_h",
+      "x": 33.02,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h44_column_44"
+    },
+    {
+      "name": "i44",
+      "role": "terminal_strip_i",
+      "x": 33.02,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i44_column_44"
+    },
+    {
+      "name": "j44",
+      "role": "terminal_strip_j",
+      "x": 33.02,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j44_column_44"
+    },
+    {
+      "name": "+t44",
+      "role": "power_rail_positive",
+      "x": 33.02,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t44",
+      "role": "power_rail_negative",
+      "x": 33.02,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b44",
+      "role": "power_rail_negative",
+      "x": 33.02,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b44",
+      "role": "power_rail_positive",
+      "x": 33.02,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a45",
+      "role": "terminal_strip_a",
+      "x": 35.56,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a45_column_45"
+    },
+    {
+      "name": "b45",
+      "role": "terminal_strip_b",
+      "x": 35.56,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b45_column_45"
+    },
+    {
+      "name": "c45",
+      "role": "terminal_strip_c",
+      "x": 35.56,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c45_column_45"
+    },
+    {
+      "name": "d45",
+      "role": "terminal_strip_d",
+      "x": 35.56,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d45_column_45"
+    },
+    {
+      "name": "e45",
+      "role": "terminal_strip_e",
+      "x": 35.56,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e45_column_45"
+    },
+    {
+      "name": "f45",
+      "role": "terminal_strip_f",
+      "x": 35.56,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f45_column_45"
+    },
+    {
+      "name": "g45",
+      "role": "terminal_strip_g",
+      "x": 35.56,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g45_column_45"
+    },
+    {
+      "name": "h45",
+      "role": "terminal_strip_h",
+      "x": 35.56,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h45_column_45"
+    },
+    {
+      "name": "i45",
+      "role": "terminal_strip_i",
+      "x": 35.56,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i45_column_45"
+    },
+    {
+      "name": "j45",
+      "role": "terminal_strip_j",
+      "x": 35.56,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j45_column_45"
+    },
+    {
+      "name": "+t45",
+      "role": "power_rail_positive",
+      "x": 35.56,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t45",
+      "role": "power_rail_negative",
+      "x": 35.56,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b45",
+      "role": "power_rail_negative",
+      "x": 35.56,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b45",
+      "role": "power_rail_positive",
+      "x": 35.56,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a46",
+      "role": "terminal_strip_a",
+      "x": 38.1,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a46_column_46"
+    },
+    {
+      "name": "b46",
+      "role": "terminal_strip_b",
+      "x": 38.1,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b46_column_46"
+    },
+    {
+      "name": "c46",
+      "role": "terminal_strip_c",
+      "x": 38.1,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c46_column_46"
+    },
+    {
+      "name": "d46",
+      "role": "terminal_strip_d",
+      "x": 38.1,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d46_column_46"
+    },
+    {
+      "name": "e46",
+      "role": "terminal_strip_e",
+      "x": 38.1,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e46_column_46"
+    },
+    {
+      "name": "f46",
+      "role": "terminal_strip_f",
+      "x": 38.1,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f46_column_46"
+    },
+    {
+      "name": "g46",
+      "role": "terminal_strip_g",
+      "x": 38.1,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g46_column_46"
+    },
+    {
+      "name": "h46",
+      "role": "terminal_strip_h",
+      "x": 38.1,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h46_column_46"
+    },
+    {
+      "name": "i46",
+      "role": "terminal_strip_i",
+      "x": 38.1,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i46_column_46"
+    },
+    {
+      "name": "j46",
+      "role": "terminal_strip_j",
+      "x": 38.1,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j46_column_46"
+    },
+    {
+      "name": "+t46",
+      "role": "power_rail_positive",
+      "x": 38.1,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t46",
+      "role": "power_rail_negative",
+      "x": 38.1,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b46",
+      "role": "power_rail_negative",
+      "x": 38.1,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b46",
+      "role": "power_rail_positive",
+      "x": 38.1,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a47",
+      "role": "terminal_strip_a",
+      "x": 40.64,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a47_column_47"
+    },
+    {
+      "name": "b47",
+      "role": "terminal_strip_b",
+      "x": 40.64,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b47_column_47"
+    },
+    {
+      "name": "c47",
+      "role": "terminal_strip_c",
+      "x": 40.64,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c47_column_47"
+    },
+    {
+      "name": "d47",
+      "role": "terminal_strip_d",
+      "x": 40.64,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d47_column_47"
+    },
+    {
+      "name": "e47",
+      "role": "terminal_strip_e",
+      "x": 40.64,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e47_column_47"
+    },
+    {
+      "name": "f47",
+      "role": "terminal_strip_f",
+      "x": 40.64,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f47_column_47"
+    },
+    {
+      "name": "g47",
+      "role": "terminal_strip_g",
+      "x": 40.64,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g47_column_47"
+    },
+    {
+      "name": "h47",
+      "role": "terminal_strip_h",
+      "x": 40.64,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h47_column_47"
+    },
+    {
+      "name": "i47",
+      "role": "terminal_strip_i",
+      "x": 40.64,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i47_column_47"
+    },
+    {
+      "name": "j47",
+      "role": "terminal_strip_j",
+      "x": 40.64,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j47_column_47"
+    },
+    {
+      "name": "+t47",
+      "role": "power_rail_positive",
+      "x": 40.64,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t47",
+      "role": "power_rail_negative",
+      "x": 40.64,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b47",
+      "role": "power_rail_negative",
+      "x": 40.64,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b47",
+      "role": "power_rail_positive",
+      "x": 40.64,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a48",
+      "role": "terminal_strip_a",
+      "x": 43.18,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a48_column_48"
+    },
+    {
+      "name": "b48",
+      "role": "terminal_strip_b",
+      "x": 43.18,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b48_column_48"
+    },
+    {
+      "name": "c48",
+      "role": "terminal_strip_c",
+      "x": 43.18,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c48_column_48"
+    },
+    {
+      "name": "d48",
+      "role": "terminal_strip_d",
+      "x": 43.18,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d48_column_48"
+    },
+    {
+      "name": "e48",
+      "role": "terminal_strip_e",
+      "x": 43.18,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e48_column_48"
+    },
+    {
+      "name": "f48",
+      "role": "terminal_strip_f",
+      "x": 43.18,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f48_column_48"
+    },
+    {
+      "name": "g48",
+      "role": "terminal_strip_g",
+      "x": 43.18,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g48_column_48"
+    },
+    {
+      "name": "h48",
+      "role": "terminal_strip_h",
+      "x": 43.18,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h48_column_48"
+    },
+    {
+      "name": "i48",
+      "role": "terminal_strip_i",
+      "x": 43.18,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i48_column_48"
+    },
+    {
+      "name": "j48",
+      "role": "terminal_strip_j",
+      "x": 43.18,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j48_column_48"
+    },
+    {
+      "name": "+t48",
+      "role": "power_rail_positive",
+      "x": 43.18,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t48",
+      "role": "power_rail_negative",
+      "x": 43.18,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b48",
+      "role": "power_rail_negative",
+      "x": 43.18,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b48",
+      "role": "power_rail_positive",
+      "x": 43.18,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a49",
+      "role": "terminal_strip_a",
+      "x": 45.72,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a49_column_49"
+    },
+    {
+      "name": "b49",
+      "role": "terminal_strip_b",
+      "x": 45.72,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b49_column_49"
+    },
+    {
+      "name": "c49",
+      "role": "terminal_strip_c",
+      "x": 45.72,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c49_column_49"
+    },
+    {
+      "name": "d49",
+      "role": "terminal_strip_d",
+      "x": 45.72,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d49_column_49"
+    },
+    {
+      "name": "e49",
+      "role": "terminal_strip_e",
+      "x": 45.72,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e49_column_49"
+    },
+    {
+      "name": "f49",
+      "role": "terminal_strip_f",
+      "x": 45.72,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f49_column_49"
+    },
+    {
+      "name": "g49",
+      "role": "terminal_strip_g",
+      "x": 45.72,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g49_column_49"
+    },
+    {
+      "name": "h49",
+      "role": "terminal_strip_h",
+      "x": 45.72,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h49_column_49"
+    },
+    {
+      "name": "i49",
+      "role": "terminal_strip_i",
+      "x": 45.72,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i49_column_49"
+    },
+    {
+      "name": "j49",
+      "role": "terminal_strip_j",
+      "x": 45.72,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j49_column_49"
+    },
+    {
+      "name": "+t49",
+      "role": "power_rail_positive",
+      "x": 45.72,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t49",
+      "role": "power_rail_negative",
+      "x": 45.72,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b49",
+      "role": "power_rail_negative",
+      "x": 45.72,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b49",
+      "role": "power_rail_positive",
+      "x": 45.72,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a50",
+      "role": "terminal_strip_a",
+      "x": 48.26,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a50_column_50"
+    },
+    {
+      "name": "b50",
+      "role": "terminal_strip_b",
+      "x": 48.26,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b50_column_50"
+    },
+    {
+      "name": "c50",
+      "role": "terminal_strip_c",
+      "x": 48.26,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c50_column_50"
+    },
+    {
+      "name": "d50",
+      "role": "terminal_strip_d",
+      "x": 48.26,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d50_column_50"
+    },
+    {
+      "name": "e50",
+      "role": "terminal_strip_e",
+      "x": 48.26,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e50_column_50"
+    },
+    {
+      "name": "f50",
+      "role": "terminal_strip_f",
+      "x": 48.26,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f50_column_50"
+    },
+    {
+      "name": "g50",
+      "role": "terminal_strip_g",
+      "x": 48.26,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g50_column_50"
+    },
+    {
+      "name": "h50",
+      "role": "terminal_strip_h",
+      "x": 48.26,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h50_column_50"
+    },
+    {
+      "name": "i50",
+      "role": "terminal_strip_i",
+      "x": 48.26,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i50_column_50"
+    },
+    {
+      "name": "j50",
+      "role": "terminal_strip_j",
+      "x": 48.26,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j50_column_50"
+    },
+    {
+      "name": "+t50",
+      "role": "power_rail_positive",
+      "x": 48.26,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t50",
+      "role": "power_rail_negative",
+      "x": 48.26,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b50",
+      "role": "power_rail_negative",
+      "x": 48.26,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b50",
+      "role": "power_rail_positive",
+      "x": 48.26,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a51",
+      "role": "terminal_strip_a",
+      "x": 50.8,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a51_column_51"
+    },
+    {
+      "name": "b51",
+      "role": "terminal_strip_b",
+      "x": 50.8,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b51_column_51"
+    },
+    {
+      "name": "c51",
+      "role": "terminal_strip_c",
+      "x": 50.8,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c51_column_51"
+    },
+    {
+      "name": "d51",
+      "role": "terminal_strip_d",
+      "x": 50.8,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d51_column_51"
+    },
+    {
+      "name": "e51",
+      "role": "terminal_strip_e",
+      "x": 50.8,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e51_column_51"
+    },
+    {
+      "name": "f51",
+      "role": "terminal_strip_f",
+      "x": 50.8,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f51_column_51"
+    },
+    {
+      "name": "g51",
+      "role": "terminal_strip_g",
+      "x": 50.8,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g51_column_51"
+    },
+    {
+      "name": "h51",
+      "role": "terminal_strip_h",
+      "x": 50.8,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h51_column_51"
+    },
+    {
+      "name": "i51",
+      "role": "terminal_strip_i",
+      "x": 50.8,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i51_column_51"
+    },
+    {
+      "name": "j51",
+      "role": "terminal_strip_j",
+      "x": 50.8,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j51_column_51"
+    },
+    {
+      "name": "+t51",
+      "role": "power_rail_positive",
+      "x": 50.8,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t51",
+      "role": "power_rail_negative",
+      "x": 50.8,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b51",
+      "role": "power_rail_negative",
+      "x": 50.8,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b51",
+      "role": "power_rail_positive",
+      "x": 50.8,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a52",
+      "role": "terminal_strip_a",
+      "x": 53.34,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a52_column_52"
+    },
+    {
+      "name": "b52",
+      "role": "terminal_strip_b",
+      "x": 53.34,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b52_column_52"
+    },
+    {
+      "name": "c52",
+      "role": "terminal_strip_c",
+      "x": 53.34,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c52_column_52"
+    },
+    {
+      "name": "d52",
+      "role": "terminal_strip_d",
+      "x": 53.34,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d52_column_52"
+    },
+    {
+      "name": "e52",
+      "role": "terminal_strip_e",
+      "x": 53.34,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e52_column_52"
+    },
+    {
+      "name": "f52",
+      "role": "terminal_strip_f",
+      "x": 53.34,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f52_column_52"
+    },
+    {
+      "name": "g52",
+      "role": "terminal_strip_g",
+      "x": 53.34,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g52_column_52"
+    },
+    {
+      "name": "h52",
+      "role": "terminal_strip_h",
+      "x": 53.34,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h52_column_52"
+    },
+    {
+      "name": "i52",
+      "role": "terminal_strip_i",
+      "x": 53.34,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i52_column_52"
+    },
+    {
+      "name": "j52",
+      "role": "terminal_strip_j",
+      "x": 53.34,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j52_column_52"
+    },
+    {
+      "name": "+t52",
+      "role": "power_rail_positive",
+      "x": 53.34,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t52",
+      "role": "power_rail_negative",
+      "x": 53.34,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b52",
+      "role": "power_rail_negative",
+      "x": 53.34,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b52",
+      "role": "power_rail_positive",
+      "x": 53.34,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a53",
+      "role": "terminal_strip_a",
+      "x": 55.88,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a53_column_53"
+    },
+    {
+      "name": "b53",
+      "role": "terminal_strip_b",
+      "x": 55.88,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b53_column_53"
+    },
+    {
+      "name": "c53",
+      "role": "terminal_strip_c",
+      "x": 55.88,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c53_column_53"
+    },
+    {
+      "name": "d53",
+      "role": "terminal_strip_d",
+      "x": 55.88,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d53_column_53"
+    },
+    {
+      "name": "e53",
+      "role": "terminal_strip_e",
+      "x": 55.88,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e53_column_53"
+    },
+    {
+      "name": "f53",
+      "role": "terminal_strip_f",
+      "x": 55.88,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f53_column_53"
+    },
+    {
+      "name": "g53",
+      "role": "terminal_strip_g",
+      "x": 55.88,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g53_column_53"
+    },
+    {
+      "name": "h53",
+      "role": "terminal_strip_h",
+      "x": 55.88,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h53_column_53"
+    },
+    {
+      "name": "i53",
+      "role": "terminal_strip_i",
+      "x": 55.88,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i53_column_53"
+    },
+    {
+      "name": "j53",
+      "role": "terminal_strip_j",
+      "x": 55.88,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j53_column_53"
+    },
+    {
+      "name": "+t53",
+      "role": "power_rail_positive",
+      "x": 55.88,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t53",
+      "role": "power_rail_negative",
+      "x": 55.88,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b53",
+      "role": "power_rail_negative",
+      "x": 55.88,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b53",
+      "role": "power_rail_positive",
+      "x": 55.88,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a54",
+      "role": "terminal_strip_a",
+      "x": 58.42,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a54_column_54"
+    },
+    {
+      "name": "b54",
+      "role": "terminal_strip_b",
+      "x": 58.42,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b54_column_54"
+    },
+    {
+      "name": "c54",
+      "role": "terminal_strip_c",
+      "x": 58.42,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c54_column_54"
+    },
+    {
+      "name": "d54",
+      "role": "terminal_strip_d",
+      "x": 58.42,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d54_column_54"
+    },
+    {
+      "name": "e54",
+      "role": "terminal_strip_e",
+      "x": 58.42,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e54_column_54"
+    },
+    {
+      "name": "f54",
+      "role": "terminal_strip_f",
+      "x": 58.42,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f54_column_54"
+    },
+    {
+      "name": "g54",
+      "role": "terminal_strip_g",
+      "x": 58.42,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g54_column_54"
+    },
+    {
+      "name": "h54",
+      "role": "terminal_strip_h",
+      "x": 58.42,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h54_column_54"
+    },
+    {
+      "name": "i54",
+      "role": "terminal_strip_i",
+      "x": 58.42,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i54_column_54"
+    },
+    {
+      "name": "j54",
+      "role": "terminal_strip_j",
+      "x": 58.42,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j54_column_54"
+    },
+    {
+      "name": "+t54",
+      "role": "power_rail_positive",
+      "x": 58.42,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t54",
+      "role": "power_rail_negative",
+      "x": 58.42,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b54",
+      "role": "power_rail_negative",
+      "x": 58.42,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b54",
+      "role": "power_rail_positive",
+      "x": 58.42,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a55",
+      "role": "terminal_strip_a",
+      "x": 60.96,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a55_column_55"
+    },
+    {
+      "name": "b55",
+      "role": "terminal_strip_b",
+      "x": 60.96,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b55_column_55"
+    },
+    {
+      "name": "c55",
+      "role": "terminal_strip_c",
+      "x": 60.96,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c55_column_55"
+    },
+    {
+      "name": "d55",
+      "role": "terminal_strip_d",
+      "x": 60.96,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d55_column_55"
+    },
+    {
+      "name": "e55",
+      "role": "terminal_strip_e",
+      "x": 60.96,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e55_column_55"
+    },
+    {
+      "name": "f55",
+      "role": "terminal_strip_f",
+      "x": 60.96,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f55_column_55"
+    },
+    {
+      "name": "g55",
+      "role": "terminal_strip_g",
+      "x": 60.96,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g55_column_55"
+    },
+    {
+      "name": "h55",
+      "role": "terminal_strip_h",
+      "x": 60.96,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h55_column_55"
+    },
+    {
+      "name": "i55",
+      "role": "terminal_strip_i",
+      "x": 60.96,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i55_column_55"
+    },
+    {
+      "name": "j55",
+      "role": "terminal_strip_j",
+      "x": 60.96,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j55_column_55"
+    },
+    {
+      "name": "+t55",
+      "role": "power_rail_positive",
+      "x": 60.96,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t55",
+      "role": "power_rail_negative",
+      "x": 60.96,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b55",
+      "role": "power_rail_negative",
+      "x": 60.96,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b55",
+      "role": "power_rail_positive",
+      "x": 60.96,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a56",
+      "role": "terminal_strip_a",
+      "x": 63.5,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a56_column_56"
+    },
+    {
+      "name": "b56",
+      "role": "terminal_strip_b",
+      "x": 63.5,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b56_column_56"
+    },
+    {
+      "name": "c56",
+      "role": "terminal_strip_c",
+      "x": 63.5,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c56_column_56"
+    },
+    {
+      "name": "d56",
+      "role": "terminal_strip_d",
+      "x": 63.5,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d56_column_56"
+    },
+    {
+      "name": "e56",
+      "role": "terminal_strip_e",
+      "x": 63.5,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e56_column_56"
+    },
+    {
+      "name": "f56",
+      "role": "terminal_strip_f",
+      "x": 63.5,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f56_column_56"
+    },
+    {
+      "name": "g56",
+      "role": "terminal_strip_g",
+      "x": 63.5,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g56_column_56"
+    },
+    {
+      "name": "h56",
+      "role": "terminal_strip_h",
+      "x": 63.5,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h56_column_56"
+    },
+    {
+      "name": "i56",
+      "role": "terminal_strip_i",
+      "x": 63.5,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i56_column_56"
+    },
+    {
+      "name": "j56",
+      "role": "terminal_strip_j",
+      "x": 63.5,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j56_column_56"
+    },
+    {
+      "name": "+t56",
+      "role": "power_rail_positive",
+      "x": 63.5,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t56",
+      "role": "power_rail_negative",
+      "x": 63.5,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b56",
+      "role": "power_rail_negative",
+      "x": 63.5,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b56",
+      "role": "power_rail_positive",
+      "x": 63.5,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a57",
+      "role": "terminal_strip_a",
+      "x": 66.04,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a57_column_57"
+    },
+    {
+      "name": "b57",
+      "role": "terminal_strip_b",
+      "x": 66.04,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b57_column_57"
+    },
+    {
+      "name": "c57",
+      "role": "terminal_strip_c",
+      "x": 66.04,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c57_column_57"
+    },
+    {
+      "name": "d57",
+      "role": "terminal_strip_d",
+      "x": 66.04,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d57_column_57"
+    },
+    {
+      "name": "e57",
+      "role": "terminal_strip_e",
+      "x": 66.04,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e57_column_57"
+    },
+    {
+      "name": "f57",
+      "role": "terminal_strip_f",
+      "x": 66.04,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f57_column_57"
+    },
+    {
+      "name": "g57",
+      "role": "terminal_strip_g",
+      "x": 66.04,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g57_column_57"
+    },
+    {
+      "name": "h57",
+      "role": "terminal_strip_h",
+      "x": 66.04,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h57_column_57"
+    },
+    {
+      "name": "i57",
+      "role": "terminal_strip_i",
+      "x": 66.04,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i57_column_57"
+    },
+    {
+      "name": "j57",
+      "role": "terminal_strip_j",
+      "x": 66.04,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j57_column_57"
+    },
+    {
+      "name": "+t57",
+      "role": "power_rail_positive",
+      "x": 66.04,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t57",
+      "role": "power_rail_negative",
+      "x": 66.04,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b57",
+      "role": "power_rail_negative",
+      "x": 66.04,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b57",
+      "role": "power_rail_positive",
+      "x": 66.04,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a58",
+      "role": "terminal_strip_a",
+      "x": 68.58,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a58_column_58"
+    },
+    {
+      "name": "b58",
+      "role": "terminal_strip_b",
+      "x": 68.58,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b58_column_58"
+    },
+    {
+      "name": "c58",
+      "role": "terminal_strip_c",
+      "x": 68.58,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c58_column_58"
+    },
+    {
+      "name": "d58",
+      "role": "terminal_strip_d",
+      "x": 68.58,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d58_column_58"
+    },
+    {
+      "name": "e58",
+      "role": "terminal_strip_e",
+      "x": 68.58,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e58_column_58"
+    },
+    {
+      "name": "f58",
+      "role": "terminal_strip_f",
+      "x": 68.58,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f58_column_58"
+    },
+    {
+      "name": "g58",
+      "role": "terminal_strip_g",
+      "x": 68.58,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g58_column_58"
+    },
+    {
+      "name": "h58",
+      "role": "terminal_strip_h",
+      "x": 68.58,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h58_column_58"
+    },
+    {
+      "name": "i58",
+      "role": "terminal_strip_i",
+      "x": 68.58,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i58_column_58"
+    },
+    {
+      "name": "j58",
+      "role": "terminal_strip_j",
+      "x": 68.58,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j58_column_58"
+    },
+    {
+      "name": "+t58",
+      "role": "power_rail_positive",
+      "x": 68.58,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t58",
+      "role": "power_rail_negative",
+      "x": 68.58,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b58",
+      "role": "power_rail_negative",
+      "x": 68.58,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b58",
+      "role": "power_rail_positive",
+      "x": 68.58,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a59",
+      "role": "terminal_strip_a",
+      "x": 71.12,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a59_column_59"
+    },
+    {
+      "name": "b59",
+      "role": "terminal_strip_b",
+      "x": 71.12,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b59_column_59"
+    },
+    {
+      "name": "c59",
+      "role": "terminal_strip_c",
+      "x": 71.12,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c59_column_59"
+    },
+    {
+      "name": "d59",
+      "role": "terminal_strip_d",
+      "x": 71.12,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d59_column_59"
+    },
+    {
+      "name": "e59",
+      "role": "terminal_strip_e",
+      "x": 71.12,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e59_column_59"
+    },
+    {
+      "name": "f59",
+      "role": "terminal_strip_f",
+      "x": 71.12,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f59_column_59"
+    },
+    {
+      "name": "g59",
+      "role": "terminal_strip_g",
+      "x": 71.12,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g59_column_59"
+    },
+    {
+      "name": "h59",
+      "role": "terminal_strip_h",
+      "x": 71.12,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h59_column_59"
+    },
+    {
+      "name": "i59",
+      "role": "terminal_strip_i",
+      "x": 71.12,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i59_column_59"
+    },
+    {
+      "name": "j59",
+      "role": "terminal_strip_j",
+      "x": 71.12,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j59_column_59"
+    },
+    {
+      "name": "+t59",
+      "role": "power_rail_positive",
+      "x": 71.12,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t59",
+      "role": "power_rail_negative",
+      "x": 71.12,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b59",
+      "role": "power_rail_negative",
+      "x": 71.12,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b59",
+      "role": "power_rail_positive",
+      "x": 71.12,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a60",
+      "role": "terminal_strip_a",
+      "x": 73.66,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a60_column_60"
+    },
+    {
+      "name": "b60",
+      "role": "terminal_strip_b",
+      "x": 73.66,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b60_column_60"
+    },
+    {
+      "name": "c60",
+      "role": "terminal_strip_c",
+      "x": 73.66,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c60_column_60"
+    },
+    {
+      "name": "d60",
+      "role": "terminal_strip_d",
+      "x": 73.66,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d60_column_60"
+    },
+    {
+      "name": "e60",
+      "role": "terminal_strip_e",
+      "x": 73.66,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e60_column_60"
+    },
+    {
+      "name": "f60",
+      "role": "terminal_strip_f",
+      "x": 73.66,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f60_column_60"
+    },
+    {
+      "name": "g60",
+      "role": "terminal_strip_g",
+      "x": 73.66,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g60_column_60"
+    },
+    {
+      "name": "h60",
+      "role": "terminal_strip_h",
+      "x": 73.66,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h60_column_60"
+    },
+    {
+      "name": "i60",
+      "role": "terminal_strip_i",
+      "x": 73.66,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i60_column_60"
+    },
+    {
+      "name": "j60",
+      "role": "terminal_strip_j",
+      "x": 73.66,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j60_column_60"
+    },
+    {
+      "name": "+t60",
+      "role": "power_rail_positive",
+      "x": 73.66,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t60",
+      "role": "power_rail_negative",
+      "x": 73.66,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b60",
+      "role": "power_rail_negative",
+      "x": 73.66,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b60",
+      "role": "power_rail_positive",
+      "x": 73.66,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    },
+    {
+      "name": "a61",
+      "role": "terminal_strip_a",
+      "x": 76.2,
+      "y": 9.1,
+      "z": -12.7,
+      "strip": "a61_column_61"
+    },
+    {
+      "name": "b61",
+      "role": "terminal_strip_b",
+      "x": 76.2,
+      "y": 9.1,
+      "z": -10.16,
+      "strip": "b61_column_61"
+    },
+    {
+      "name": "c61",
+      "role": "terminal_strip_c",
+      "x": 76.2,
+      "y": 9.1,
+      "z": -7.62,
+      "strip": "c61_column_61"
+    },
+    {
+      "name": "d61",
+      "role": "terminal_strip_d",
+      "x": 76.2,
+      "y": 9.1,
+      "z": -5.08,
+      "strip": "d61_column_61"
+    },
+    {
+      "name": "e61",
+      "role": "terminal_strip_e",
+      "x": 76.2,
+      "y": 9.1,
+      "z": -2.54,
+      "strip": "e61_column_61"
+    },
+    {
+      "name": "f61",
+      "role": "terminal_strip_f",
+      "x": 76.2,
+      "y": 9.1,
+      "z": 2.54,
+      "strip": "f61_column_61"
+    },
+    {
+      "name": "g61",
+      "role": "terminal_strip_g",
+      "x": 76.2,
+      "y": 9.1,
+      "z": 5.08,
+      "strip": "g61_column_61"
+    },
+    {
+      "name": "h61",
+      "role": "terminal_strip_h",
+      "x": 76.2,
+      "y": 9.1,
+      "z": 7.62,
+      "strip": "h61_column_61"
+    },
+    {
+      "name": "i61",
+      "role": "terminal_strip_i",
+      "x": 76.2,
+      "y": 9.1,
+      "z": 10.16,
+      "strip": "i61_column_61"
+    },
+    {
+      "name": "j61",
+      "role": "terminal_strip_j",
+      "x": 76.2,
+      "y": 9.1,
+      "z": 12.7,
+      "strip": "j61_column_61"
+    },
+    {
+      "name": "+t61",
+      "role": "power_rail_positive",
+      "x": 76.2,
+      "y": 9.1,
+      "z": -20.32,
+      "strip": "+t"
+    },
+    {
+      "name": "-t61",
+      "role": "power_rail_negative",
+      "x": 76.2,
+      "y": 9.1,
+      "z": -22.86,
+      "strip": "-t"
+    },
+    {
+      "name": "-b61",
+      "role": "power_rail_negative",
+      "x": 76.2,
+      "y": 9.1,
+      "z": 20.32,
+      "strip": "-b"
+    },
+    {
+      "name": "+b61",
+      "role": "power_rail_positive",
+      "x": 76.2,
+      "y": 9.1,
+      "z": 22.86,
+      "strip": "+b"
+    }
+  ],
+  "notes": "61 columns x 10 terminal tie points plus 4 power rails; columns a-e and f-j are separated by the centre channel. Each lettered column of 5 holes shares one electrical node.",
+  "plug_y_mm": 9.1
+}
