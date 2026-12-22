@@ -1,0 +1,353 @@
+{
+  "id": "arduino_uno",
+  "board": "Arduino Uno R3",
+  "units": "mm",
+  "coordinate_system": {
+    "x": "left (USB) to right",
+    "y": "up, PCB underside = 0",
+    "z": "top (digital header) to bottom (power/analog headers)"
+  },
+  "grid_snap": true,
+  "pitch_mm": 2.54,
+  "plug_y_mm": 10.4,
+  "glb_bounds_mm": {
+    "x": [
+      -44.275,
+      34.3
+    ],
+    "y": [
+      0.0,
+      12.9
+    ],
+    "z": [
+      -26.7,
+      28.0
+    ]
+  },
+  "headers": [
+    {
+      "name": "digital_top",
+      "count": 16,
+      "x0_mm": -20.32,
+      "z_mm": -22.86,
+      "pitch_mm": 2.54
+    },
+    {
+      "name": "power_bottom",
+      "count": 8,
+      "x0_mm": -25.4,
+      "z_mm": 22.86,
+      "pitch_mm": 2.54
+    },
+    {
+      "name": "analog_bottom",
+      "count": 6,
+      "x0_mm": 7.62,
+      "z_mm": 22.86,
+      "pitch_mm": 2.54
+    }
+  ],
+  "pins": [
+    {
+      "name": "D0",
+      "role": "digital / UART RX",
+      "row": "digital_top",
+      "col": 0,
+      "x": -20.32,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": "RX0"
+    },
+    {
+      "name": "D1",
+      "role": "digital / UART TX",
+      "row": "digital_top",
+      "col": 1,
+      "x": -17.78,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": "TX0"
+    },
+    {
+      "name": "D2",
+      "role": "digital / ext int0",
+      "row": "digital_top",
+      "col": 2,
+      "x": -15.24,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": ""
+    },
+    {
+      "name": "D3",
+      "role": "digital PWM / ext int1",
+      "row": "digital_top",
+      "col": 3,
+      "x": -12.7,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": "~"
+    },
+    {
+      "name": "D4",
+      "role": "digital",
+      "row": "digital_top",
+      "col": 4,
+      "x": -10.16,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": ""
+    },
+    {
+      "name": "D5",
+      "role": "digital PWM",
+      "row": "digital_top",
+      "col": 5,
+      "x": -7.62,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": "~"
+    },
+    {
+      "name": "D6",
+      "role": "digital PWM",
+      "row": "digital_top",
+      "col": 6,
+      "x": -5.08,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": "~"
+    },
+    {
+      "name": "D7",
+      "role": "digital",
+      "row": "digital_top",
+      "col": 7,
+      "x": -2.54,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": ""
+    },
+    {
+      "name": "D8",
+      "role": "digital",
+      "row": "digital_top",
+      "col": 8,
+      "x": 0.0,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": ""
+    },
+    {
+      "name": "D9",
+      "role": "digital PWM",
+      "row": "digital_top",
+      "col": 9,
+      "x": 2.54,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": "~"
+    },
+    {
+      "name": "D10",
+      "role": "digital PWM / SPI SS",
+      "row": "digital_top",
+      "col": 10,
+      "x": 5.08,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": "~"
+    },
+    {
+      "name": "D11",
+      "role": "digital PWM / SPI MOSI",
+      "row": "digital_top",
+      "col": 11,
+      "x": 7.62,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": "~"
+    },
+    {
+      "name": "D12",
+      "role": "digital / SPI MISO",
+      "row": "digital_top",
+      "col": 12,
+      "x": 10.16,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": ""
+    },
+    {
+      "name": "D13",
+      "role": "digital / SPI SCK / onboard LED",
+      "row": "digital_top",
+      "col": 13,
+      "x": 12.7,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": ""
+    },
+    {
+      "name": "GND",
+      "role": "ground",
+      "row": "digital_top",
+      "col": 14,
+      "x": 15.24,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": ""
+    },
+    {
+      "name": "AREF",
+      "role": "analog reference input",
+      "row": "digital_top",
+      "col": 15,
+      "x": 17.78,
+      "y": 10.4,
+      "z": -22.86,
+      "alias": ""
+    },
+    {
+      "name": "NC",
+      "role": "not connected (rev3 pad)",
+      "row": "power_bottom",
+      "col": 0,
+      "x": -25.4,
+      "y": 10.4,
+      "z": 22.86,
+      "alias": "IOREF on R3"
+    },
+    {
+      "name": "IOREF",
+      "role": "logic level reference (5V)",
+      "row": "power_bottom",
+      "col": 1,
+      "x": -22.86,
+      "y": 10.4,
+      "z": 22.86,
+      "alias": ""
+    },
+    {
+      "name": "RESET",
+      "role": "active-low MCU reset",
+      "row": "power_bottom",
+      "col": 2,
+      "x": -20.32,
+      "y": 10.4,
+      "z": 22.86,
+      "alias": ""
+    },
+    {
+      "name": "3V3",
+      "role": "3.3V regulated output (150 mA max)",
+      "row": "power_bottom",
+      "col": 3,
+      "x": -17.78,
+      "y": 10.4,
+      "z": 22.86,
+      "alias": ""
+    },
+    {
+      "name": "5V",
+      "role": "5V regulated output / USB feed",
+      "row": "power_bottom",
+      "col": 4,
+      "x": -15.24,
+      "y": 10.4,
+      "z": 22.86,
+      "alias": ""
+    },
+    {
+      "name": "GND",
+      "role": "ground",
+      "row": "power_bottom",
+      "col": 5,
+      "x": -12.7,
+      "y": 10.4,
+      "z": 22.86,
+      "alias": ""
+    },
+    {
+      "name": "GND",
+      "role": "ground",
+      "row": "power_bottom",
+      "col": 6,
+      "x": -10.16,
+      "y": 10.4,
+      "z": 22.86,
+      "alias": ""
+    },
+    {
+      "name": "VIN",
+      "role": "7-12V unregulated input",
+      "row": "power_bottom",
+      "col": 7,
+      "x": -7.62,
+      "y": 10.4,
+      "z": 22.86,
+      "alias": ""
+    },
+    {
+      "name": "A0",
+      "role": "analog input / ADC0",
+      "row": "analog_bottom",
+      "col": 0,
+      "x": 7.62,
+      "y": 10.4,
+      "z": 22.86,
+      "alias": ""
+    },
+    {
+      "name": "A1",
+      "role": "analog input / ADC1",
+      "row": "analog_bottom",
+      "col": 1,
+      "x": 10.16,
+      "y": 10.4,
+      "z": 22.86,
+      "alias": ""
+    },
+    {
+      "name": "A2",
+      "role": "analog input / ADC2",
+      "row": "analog_bottom",
+      "col": 2,
+      "x": 12.7,
+      "y": 10.4,
+      "z": 22.86,
+      "alias": ""
+    },
+    {
+      "name": "A3",
+      "role": "analog input / ADC3",
+      "row": "analog_bottom",
+      "col": 3,
+      "x": 15.24,
+      "y": 10.4,
+      "z": 22.86,
+      "alias": ""
+    },
+    {
+      "name": "A4",
+      "role": "analog input / ADC4 / I2C SDA",
+      "row": "analog_bottom",
+      "col": 4,
+      "x": 17.78,
+      "y": 10.4,
+      "z": 22.86,
+      "alias": "SDA"
+    },
+    {
+      "name": "A5",
+      "role": "analog input / ADC5 / I2C SCL",
+      "row": "analog_bottom",
+      "col": 5,
+      "x": 20.32,
+      "y": 10.4,
+      "z": 22.86,
+      "alias": "SCL"
+    }
+  ],
+  "notes": "Coordinates are socket centres at the top of the female headers; attach flex_wire_arc endpoints here. ICSP 2x3 pads are visual only; use the named header pins for wiring."
+}
